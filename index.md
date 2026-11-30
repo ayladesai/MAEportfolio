@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+My name is Ayla Desai I am a sophomore studying mechanical engineering. I am a member of Cornell Baja Racing and enjoy working and learning about the automotive industry. I am looking for internships to expand my knowledge and learn about new facets of mechanical engineering.
