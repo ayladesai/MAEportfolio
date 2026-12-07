@@ -89,7 +89,11 @@ $$
 Percent difference between the two, relative to R-134a:
 
 $$
-\%\,\text{difference} = \frac{r_{134a} - r_{1234yf}}{r_{134a}} \times 100\% = \frac{3.6373 - 3.4906}{3.6373} \times 100\% = 4.03\%
+\begin{aligned}
+\%\,\text{difference} &= \frac{r_{134a} - r_{1234yf}}{r_{134a}} \times 100\% \\
+&= \frac{3.6373 - 3.4906}{3.6373} \times 100\% \\
+&= 4.03\%
+\end{aligned}
 $$
 
 ### Part B: Determine the four thermodynamic states
