@@ -81,7 +81,32 @@ Actual compressor exit. Values go here.
 
 #### State 2s
 
-Isentropic compressor exit. Values go here.
+Isentropic compressor exit. At the condenser saturation temperature of 50 °C:
+
+$$
+\begin{aligned}
+s_g &= 1.6092 \text{ kJ/(kg·K)} \\
+s_f &= 1.2312 \text{ kJ/(kg·K)}
+\end{aligned}
+$$
+
+The compression from state 1 is isentropic, so:
+
+$$
+s_{2s} = s_1 = 1.5987 \text{ kJ/(kg·K)}
+$$
+
+Since $$s_f < s_{2s} < s_g$$, state 2s falls inside the saturation dome. The quality at state 2s is then:
+
+$$
+x_{2s} = \frac{s_{2s} - s_f}{s_g - s_f} = \frac{1.5987 - 1.2312}{1.6092 - 1.2312} = 0.972
+$$
+
+The enthalpy at state 2s is then:
+
+$$
+h_{2s} = h_f + x_{2s}\,(h_g - h_f) = 269.85 + 0.972\,(391.98 - 269.85) = 388.56 \text{ kJ/kg}
+$$
 
 Explain your results here.
 
