@@ -267,4 +267,10 @@ $$
 | Compressor inlet volume flow (m³/h) | 10.19 | 11.67 | +14.5% |
 {: .state-table}
 
-Each change is measured from R-134a: (R-1234yf − R-134a) / R-134a × 100%.
+Each change is measured from R-134a:
+
+$$
+\%\,\text{change} = \frac{X_{1234yf} - X_{134a}}{X_{134a}} \times 100\%
+$$
+
+where $$X$$ is the quantity in that row.
