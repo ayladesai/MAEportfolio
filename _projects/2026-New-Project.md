@@ -16,7 +16,13 @@ A manufacturer wants to switch from using R-134a to R-1234f; however, they want 
 Determine the evaporator pressure of R-1234f at 5 °C:
 
 $$
-P_{evap} = P_{sat}\big\vert_{T = 5^\circ\text{C}} = 3.73 \text{ bar}
+P_{evap} = P_{sat}\big\vert_{T = 5^\circ\text{C}} = 3.73 \text{ bar} = 373 \text{ kPa} = 0.373 \text{ MPa}
+$$
+
+Determine the condenser pressure of R-1234f at 50 °C:
+
+$$
+P_{cond} = P_{sat}\big\vert_{T = 50^\circ\text{C}} = 13.02 \text{ bar} = 1302 \text{ kPa} = 1.302 \text{ MPa}
 $$
 
 Explain your results here.
