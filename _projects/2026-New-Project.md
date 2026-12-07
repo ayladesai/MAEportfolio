@@ -205,7 +205,10 @@ A dash marks a value that wasn't needed for the analysis. State 2 is superheated
 #### Refrigeration effect
 
 $$
-q_e = h_1 - h_4 = 366.520 \text{ kJ/kg} - 269.85 \text{ kJ/kg} = 96.67 \text{ kJ/kg} \approx \boxed{96.7 \text{ kJ/kg}}
+\begin{aligned}
+q_e &= h_1 - h_4 = 366.520 \text{ kJ/kg} - 269.85 \text{ kJ/kg} \\
+&= 96.67 \text{ kJ/kg} \approx \boxed{96.7 \text{ kJ/kg}}
+\end{aligned}
 $$
 
 #### Refrigerant mass flow rate
@@ -241,7 +244,10 @@ $$
 #### Condenser heat-rejection rate
 
 $$
-\dot{Q}_c = \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.978397 \text{ kW} = 8.478397 \text{ kW} \approx \boxed{8.48 \text{ kW}}
+\begin{aligned}
+\dot{Q}_c &= \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.978397 \text{ kW} \\
+&= 8.478397 \text{ kW} \approx \boxed{8.48 \text{ kW}}
+\end{aligned}
 $$
 
 #### Compressor inlet volumetric flow rate
