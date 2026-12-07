@@ -116,10 +116,14 @@ $$
 
 #### State 4
 
-Expansion valve exit. The throttling process keeps enthalpy constant, so $$h_4 = h_3 = 269.85$$ kJ/kg. The quality at state 4 is then:
+Expansion valve exit. The throttling process keeps enthalpy constant, so $$h_4 = h_3 = 269.85 \text{ kJ/kg}$$. The quality at state 4 is then:
 
 $$
-x_4 = \frac{h_3 - h_f}{h_g - h_f} = \frac{269.85 - 206.51}{366.52 - 206.51} = 0.396
+\begin{aligned}
+x_4 &= \frac{h_3 - h_f}{h_g - h_f} \\
+&= \frac{269.85 \text{ kJ/kg} - 206.51 \text{ kJ/kg}}{366.52 \text{ kJ/kg} - 206.51 \text{ kJ/kg}} \\
+&= 0.396
+\end{aligned}
 $$
 
 #### State 2s
@@ -142,13 +146,21 @@ $$
 Since $$s_f < s_{2s} < s_g$$, state 2s falls inside the saturation dome. The quality at state 2s is then:
 
 $$
-x_{2s} = \frac{s_{2s} - s_f}{s_g - s_f} = \frac{1.5987 - 1.2312}{1.6092 - 1.2312} = 0.972
+\begin{aligned}
+x_{2s} &= \frac{s_{2s} - s_f}{s_g - s_f} \\
+&= \frac{1.5987 \text{ kJ/(kg·K)} - 1.2312 \text{ kJ/(kg·K)}}{1.6092 \text{ kJ/(kg·K)} - 1.2312 \text{ kJ/(kg·K)}} \\
+&= 0.972
+\end{aligned}
 $$
 
 The enthalpy at state 2s is then:
 
 $$
-h_{2s} = h_f + x_{2s}\,(h_g - h_f) = 269.85 + 0.972\,(391.98 - 269.85) = 388.56 \text{ kJ/kg}
+\begin{aligned}
+h_{2s} &= h_f + x_{2s}\,(h_g - h_f) \\
+&= 269.85 \text{ kJ/kg} + 0.972\,(391.98 \text{ kJ/kg} - 269.85 \text{ kJ/kg}) \\
+&= 388.56 \text{ kJ/kg}
+\end{aligned}
 $$
 
 #### State 2
@@ -164,7 +176,7 @@ Solving for $$h_2$$:
 $$
 \begin{aligned}
 h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
-&= 366.52 + \frac{388.56 - 366.52}{0.75} \\
+&= 366.52 \text{ kJ/kg} + \frac{388.56 \text{ kJ/kg} - 366.52 \text{ kJ/kg}}{0.75} \\
 &= 395.91 \text{ kJ/kg}
 \end{aligned}
 $$
@@ -174,7 +186,7 @@ $$
 #### Refrigeration effect
 
 $$
-q_e = h_1 - h_4 = 366.520 - 269.85 = 96.67 \text{ kJ/kg}
+q_e = h_1 - h_4 = 366.520 \text{ kJ/kg} - 269.85 \text{ kJ/kg} = 96.67 \text{ kJ/kg}
 $$
 
 #### Refrigerant mass flow rate
@@ -194,7 +206,11 @@ $$
 #### Compressor power
 
 $$
-\dot{W}_c = \dot{m}\,(h_2 - h_1) = (0.06724)(395.91 - 366.52) = 1.98 \text{ kW}
+\begin{aligned}
+\dot{W}_c &= \dot{m}\,(h_2 - h_1) \\
+&= (0.06724 \text{ kg/s})(395.91 \text{ kJ/kg} - 366.52 \text{ kJ/kg}) \\
+&= 1.98 \text{ kW}
+\end{aligned}
 $$
 
 #### Coefficient of performance
@@ -212,7 +228,11 @@ $$
 #### Compressor inlet volumetric flow rate
 
 $$
-\dot{V}_1 = \dot{m}\,v_1 = (0.06724)(0.0482) = 0.003241 \text{ m}^3\text{/s} = 11.67 \text{ m}^3\text{/h}
+\begin{aligned}
+\dot{V}_1 &= \dot{m}\,v_1 \\
+&= (0.06724 \text{ kg/s})(0.0482 \text{ m}^3\text{/kg}) \\
+&= 0.003241 \text{ m}^3\text{/s} = 11.67 \text{ m}^3\text{/h}
+\end{aligned}
 $$
 
 ### Part D: Comparing R-134a and R-1234yf
