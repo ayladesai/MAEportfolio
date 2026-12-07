@@ -59,14 +59,6 @@ s_1 &= 1.5987 \text{ kJ/(kg·K)}
 \end{aligned}
 $$
 
-#### State 2
-
-Actual compressor exit. Values go here.
-
-#### State 2s
-
-Isentropic compressor exit. Values go here.
-
 #### State 3
 
 Condenser exit. Values go here.
@@ -74,6 +66,14 @@ Condenser exit. Values go here.
 #### State 4
 
 Expansion valve exit. Values go here.
+
+#### State 2
+
+Actual compressor exit. Values go here.
+
+#### State 2s
+
+Isentropic compressor exit. Values go here.
 
 Explain your results here.
 
