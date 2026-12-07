@@ -43,6 +43,30 @@ $$
 \%\,\text{difference} = \frac{r_{134a} - r_{1234f}}{r_{134a}} \times 100\% = \frac{3.6373 - 3.4906}{3.6373} \times 100\% = 4.03\%
 $$
 
+### Part B
+
+Determine the four thermodynamic states of the cycle:
+
+#### State 1
+
+Compressor inlet. Values go here.
+
+#### State 2
+
+Actual compressor exit. Values go here.
+
+#### State 2s
+
+Isentropic compressor exit. Values go here.
+
+#### State 3
+
+Condenser exit. Values go here.
+
+#### State 4
+
+Expansion valve exit. Values go here.
+
 Explain your results here.
 
 ![Describe this image]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
