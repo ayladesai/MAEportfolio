@@ -3,11 +3,60 @@ layout: project
 title: 1234f Refrigerator
 description: Redesigning a refrigeration cycle to use a 1234f refrigerant.
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Describe the main image here for screen readers
+image: /assets/images/refrigeration-cycle.svg
+imagealt: Diagram of the vapor-compression cycle. Refrigerant flows from the evaporator at 5 °C (state 1) to the compressor with efficiency 0.75 (state 2), the condenser at 50 °C (state 3), and the expansion valve where h4 equals h3 (state 4), then back to the evaporator.
 ---
 
-A manufacturer wants to switch from using R-134a to R-1234f; however, they want the refrigeration cycle to maintain the same evaporator cooling capacity and the same evaporator and condenser saturation temperatures.
+## Introduction
+
+A manufacturer wants to switch an automobile air-conditioning system from R-134a to R-1234yf. The redesigned system must keep the same evaporator cooling capacity and the same evaporator and condenser saturation temperatures. The goal is to find out what changes in the cycle when the refrigerant changes, even though the cooling it has to provide stays the same.
+
+The system is a conventional vapor-compression refrigeration cycle, shown above. Refrigerant flows through the compressor, condenser, expansion valve and evaporator in the sequence 1 → 2 → 3 → 4 → 1.
+
+### Assumptions
+
+The same assumptions apply to both refrigerants:
+
+- Steady-state operation.
+- Negligible pressure losses in the evaporator, condenser and connecting lines.
+- Saturated vapor enters the compressor (no suction superheat).
+- Saturated liquid leaves the condenser (no liquid subcooling).
+- The expansion valve is isenthalpic, so $$h_4 = h_3$$.
+- The compressor's isentropic efficiency is 75% for both refrigerants.
+- Changes in kinetic and potential energy are negligible.
+
+### Design requirements
+
+Both the original R-134a system and the replacement system must meet these requirements:
+
+| Parameter | Specified value |
+|---|---|
+| Evaporator cooling capacity, $$\dot{Q}_e$$ | 6.50 kW |
+| Evaporator saturation temperature, $$T_e$$ | 5 °C |
+| Condenser saturation temperature, $$T_c$$ | 50 °C |
+| Compressor inlet superheat | 0 K |
+| Condenser outlet subcooling | 0 K |
+| Compressor isentropic efficiency, $$\eta_c$$ | 0.75 |
+| Expansion valve | Isenthalpic |
+
+Both saturation temperatures are held fixed during the conversion. In a real car the condenser temperature depends on the ambient temperature, condenser airflow and heat-rejection rate, but holding it fixed isolates the effect of changing the refrigerant.
+
+### R-134a baseline
+
+The original R-134a system is the baseline the new refrigerant is compared against:
+
+| Quantity | R-134a result |
+|---|---|
+| Evaporator pressure | 3.626 bar |
+| Condenser pressure | 13.189 bar |
+| Refrigeration effect | 129.20 kJ/kg |
+| Refrigerant mass flow rate | 0.05031 kg/s |
+| Compressor discharge enthalpy | 286.22 kJ/kg |
+| Compressor power | 1.79 kW |
+| Cooling COP | 3.63 |
+| Condenser heat rejection | 8.29 kW |
+| Compressor inlet volume flow | 10.19 m³/h |
+| Compressor pressure ratio | 3.64 |
 
 ## Analysis
 
@@ -75,24 +124,6 @@ $$
 x_4 = \frac{h_3 - h_f}{h_g - h_f} = \frac{269.85 - 206.51}{366.52 - 206.51} = 0.396
 $$
 
-#### State 2
-
-Actual compressor exit. The compressor's isentropic efficiency is:
-
-$$
-\eta_c = \frac{h_{2s} - h_1}{h_2 - h_1} = 0.75
-$$
-
-Solving for $$h_2$$:
-
-$$
-\begin{aligned}
-h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
-&= 366.52 + \frac{388.56 - 366.52}{0.75} \\
-&= 395.91 \text{ kJ/kg}
-\end{aligned}
-$$
-
 #### State 2s
 
 Isentropic compressor exit. At the condenser saturation temperature of 50 °C:
@@ -122,8 +153,20 @@ $$
 h_{2s} = h_f + x_{2s}\,(h_g - h_f) = 269.85 + 0.972\,(391.98 - 269.85) = 388.56 \text{ kJ/kg}
 $$
 
-Explain your results here.
+#### State 2
 
-![Describe this image]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+Actual compressor exit. The compressor's isentropic efficiency is:
 
-Final paragraph goes here. The image above floats to the left of this text.
+$$
+\eta_c = \frac{h_{2s} - h_1}{h_2 - h_1} = 0.75
+$$
+
+Solving for $$h_2$$:
+
+$$
+\begin{aligned}
+h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
+&= 366.52 + \frac{388.56 - 366.52}{0.75} \\
+&= 395.91 \text{ kJ/kg}
+\end{aligned}
+$$

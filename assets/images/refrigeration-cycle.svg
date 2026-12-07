@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 0 720 480" width="720" height="480" role="img" aria-labelledby="t">
+  <title id="t">Vapor-compression refrigeration cycle: compressor, condenser, expansion valve and evaporator connected in a loop through states 1 to 4</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L10,5 L0,9 z" fill="#1f2a2a"/>
+    </marker>
+  </defs>
+
+  <rect x="-30" y="0" width="720" height="480" fill="#ffffff"/>
+
+  <g transform="translate(0,20)" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1f2a2a" text-anchor="middle">
+    <!-- Boxes -->
+    <g fill="#ffffff" stroke="#1f2a2a" stroke-width="1.5">
+      <rect x="145" y="120" width="170" height="64" rx="8"/>
+      <rect x="375" y="120" width="170" height="64" rx="8"/>
+      <rect x="375" y="280" width="170" height="64" rx="8"/>
+      <rect x="145" y="280" width="170" height="64" rx="8"/>
+    </g>
+
+    <!-- Compressor -->
+    <text x="230" y="147">Compressor</text>
+    <text x="230" y="172"><tspan font-style="italic">η</tspan><tspan font-size="12" dy="4">c</tspan><tspan dy="-4"> = 0.75</tspan></text>
+
+    <!-- Condenser -->
+    <text x="460" y="147">Condenser</text>
+    <text x="460" y="172"><tspan font-style="italic">T</tspan><tspan font-size="12" dy="4">3</tspan><tspan dy="-4"> = 50 °C</tspan></text>
+
+    <!-- Expansion valve -->
+    <text x="460" y="307">Expansion valve</text>
+    <text x="460" y="332"><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">4</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic">h</tspan><tspan font-size="12" dy="4">3</tspan></text>
+
+    <!-- Evaporator -->
+    <text x="230" y="307">Evaporator</text>
+    <text x="230" y="332"><tspan font-style="italic">T</tspan><tspan font-size="12" dy="4">e</tspan><tspan dy="-4"> = 5 °C</tspan></text>
+
+    <!-- Flow arrows and state numbers -->
+    <g stroke="#1f2a2a" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+      <line x1="315" y1="152" x2="373" y2="152"/>
+      <line x1="460" y1="184" x2="460" y2="278"/>
+      <line x1="375" y1="312" x2="317" y2="312"/>
+      <line x1="230" y1="280" x2="230" y2="186"/>
+    </g>
+    <text x="345" y="141">2</text>
+    <text x="476" y="238">3</text>
+    <text x="345" y="334">4</text>
+    <text x="214" y="238">1</text>
+
+    <!-- Energy transfers -->
+    <text x="230" y="102">Compressor work input</text>
+    <text x="557" y="158" text-anchor="start">Heat rejected</text>
+    <text x="133" y="318" text-anchor="end">Heat absorbed</text>
+  </g>
+</svg>
