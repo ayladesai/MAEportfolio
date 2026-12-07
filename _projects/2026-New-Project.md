@@ -253,3 +253,18 @@ $$
 $$
 
 ### Part D: Comparing R-134a and R-1234yf
+
+| Quantity | R-134a | R-1234yf | Change |
+|---|---:|---:|---:|
+| Evaporator pressure (bar) | 3.626 | 3.73 | +2.9% |
+| Condenser pressure (bar) | 13.189 | 13.02 | −1.3% |
+| Compressor pressure ratio | 3.64 | 3.49 | −4.0% |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | −25.2% |
+| Mass flow rate (kg/s) | 0.05031 | 0.06724 | +33.7% |
+| Compressor power (kW) | 1.79 | 1.98 | +10.6% |
+| Cooling COP | 3.63 | 3.28 | −9.6% |
+| Condenser heat rejection (kW) | 8.29 | 8.48 | +2.3% |
+| Compressor inlet volume flow (m³/h) | 10.19 | 11.67 | +14.5% |
+{: .state-table}
+
+Each change is measured from R-134a: (R-1234yf − R-134a) / R-134a × 100%.
