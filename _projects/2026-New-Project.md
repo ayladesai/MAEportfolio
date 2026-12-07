@@ -25,6 +25,24 @@ $$
 P_{cond} = P_{sat}\big\vert_{T = 50^\circ\text{C}} = 13.02 \text{ bar} = 1302 \text{ kPa} = 1.302 \text{ MPa}
 $$
 
+The compressor pressure ratio for R-1234f:
+
+$$
+r_{1234f} = \frac{P_{cond}}{P_{evap}} = \frac{13.02 \text{ bar}}{3.73 \text{ bar}} = 3.49
+$$
+
+The compressor pressure ratio for R-134a, at the same saturation temperatures:
+
+$$
+r_{134a} = \frac{13.189 \text{ bar}}{3.626 \text{ bar}} = 3.64
+$$
+
+Percent difference between the two, relative to R-134a:
+
+$$
+\%\,\text{difference} = \frac{r_{134a} - r_{1234f}}{r_{134a}} \times 100\% = \frac{3.6373 - 3.4906}{3.6373} \times 100\% = 4.03\%
+$$
+
 Explain your results here.
 
 ![Describe this image]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
