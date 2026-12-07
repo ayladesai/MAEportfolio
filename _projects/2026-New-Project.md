@@ -197,4 +197,10 @@ $$
 \dot{W}_c = \dot{m}\,(h_2 - h_1) = (0.06724)(395.91 - 366.52) = 1.98 \text{ kW}
 $$
 
+#### Coefficient of performance
+
+$$
+COP_R = \frac{\dot{Q}_e}{\dot{W}_c} = \frac{6.50 \text{ kW}}{1.98 \text{ kW}} = 3.28
+$$
+
 ### Part D: Evaluate the conversion
