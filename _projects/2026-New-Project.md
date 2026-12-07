@@ -168,3 +168,7 @@ h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
 &= 395.91 \text{ kJ/kg}
 \end{aligned}
 $$
+
+### Part C: Calculate R-1234yf system performance
+
+### Part D: Evaluate the conversion
