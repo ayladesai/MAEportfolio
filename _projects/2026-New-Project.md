@@ -49,7 +49,15 @@ Determine the four thermodynamic states of the cycle:
 
 #### State 1
 
-Compressor inlet. Values go here.
+Compressor inlet. The refrigerant is a saturated vapor, so:
+
+$$
+\begin{aligned}
+h_1 &= 366.5200 \text{ kJ/kg} \\
+v_1 &= 0.0482 \text{ m}^3\text{/kg} \\
+s_1 &= 1.5987 \text{ kJ/(kg·K)}
+\end{aligned}
+$$
 
 #### State 2
 
