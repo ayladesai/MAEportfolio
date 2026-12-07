@@ -1,7 +1,7 @@
 ---
 layout: project
-title: 1234f Refrigerator
-description: Redesigning a refrigeration cycle to use a 1234f refrigerant.
+title: R-1234yf Refrigerator
+description: Redesigning a refrigeration cycle to use R-1234yf refrigerant.
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/refrigeration-cycle.svg
 imagealt: Diagram of the vapor-compression cycle. Refrigerant flows from the evaporator at 5 °C (state 1) to the compressor with efficiency 0.75 (state 2), the condenser at 50 °C (state 3), and the expansion valve where h4 equals h3 (state 4), then back to the evaporator.
@@ -60,24 +60,24 @@ The original R-134a system is the baseline the new refrigerant is compared again
 
 ## Analysis
 
-### Part A
+### Part A: Determine the R-1234yf operating pressures
 
-Determine the evaporator pressure of R-1234f at 5 °C:
+Determine the evaporator pressure of R-1234yf at 5 °C:
 
 $$
 P_{evap} = P_{sat}\big\vert_{T = 5^\circ\text{C}} = 3.73 \text{ bar} = 373 \text{ kPa} = 0.373 \text{ MPa}
 $$
 
-Determine the condenser pressure of R-1234f at 50 °C:
+Determine the condenser pressure of R-1234yf at 50 °C:
 
 $$
 P_{cond} = P_{sat}\big\vert_{T = 50^\circ\text{C}} = 13.02 \text{ bar} = 1302 \text{ kPa} = 1.302 \text{ MPa}
 $$
 
-The compressor pressure ratio for R-1234f:
+The compressor pressure ratio for R-1234yf:
 
 $$
-r_{1234f} = \frac{P_{cond}}{P_{evap}} = \frac{13.02 \text{ bar}}{3.73 \text{ bar}} = 3.49
+r_{1234yf} = \frac{P_{cond}}{P_{evap}} = \frac{13.02 \text{ bar}}{3.73 \text{ bar}} = 3.49
 $$
 
 The compressor pressure ratio for R-134a, at the same saturation temperatures:
@@ -89,12 +89,10 @@ $$
 Percent difference between the two, relative to R-134a:
 
 $$
-\%\,\text{difference} = \frac{r_{134a} - r_{1234f}}{r_{134a}} \times 100\% = \frac{3.6373 - 3.4906}{3.6373} \times 100\% = 4.03\%
+\%\,\text{difference} = \frac{r_{134a} - r_{1234yf}}{r_{134a}} \times 100\% = \frac{3.6373 - 3.4906}{3.6373} \times 100\% = 4.03\%
 $$
 
-### Part B
-
-Determine the four thermodynamic states of the cycle:
+### Part B: Determine the four thermodynamic states
 
 #### State 1
 
