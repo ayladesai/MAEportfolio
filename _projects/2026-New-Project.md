@@ -77,7 +77,21 @@ $$
 
 #### State 2
 
-Actual compressor exit. Values go here.
+Actual compressor exit. The compressor's isentropic efficiency is:
+
+$$
+\eta_c = \frac{h_{2s} - h_1}{h_2 - h_1} = 0.75
+$$
+
+Solving for $$h_2$$:
+
+$$
+\begin{aligned}
+h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
+&= 366.52 + \frac{388.56 - 366.52}{0.75} \\
+&= 395.91 \text{ kJ/kg}
+\end{aligned}
+$$
 
 #### State 2s
 
