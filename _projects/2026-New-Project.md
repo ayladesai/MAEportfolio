@@ -11,20 +11,12 @@ A manufacturer wants to switch from using R-134a to R-1234f; however, they want 
 
 ## Analysis
 
-Part A:
-Determine the evaparator pressure of R-1234f at 5 degrees celsius:
-$$
+### Part A
 
-Math works anywhere on this page. Wrap it in double dollar signs. Inside a sentence it stays inline, like the bending stress $$\sigma = \frac{My}{I}$$ in this line.
-
-On its own line, with a blank line above and below, it becomes a centered equation:
+Determine the evaporator pressure of R-1234f at 5 °C:
 
 $$
-\sum F_x = 0, \qquad \sum F_y = 0, \qquad \sum M_A = 0
-$$
-
-$$
-\delta_{max} = \frac{5 w L^4}{384 E I}
+P_{evap} = P_{sat}\big\vert_{T = 5^\circ\text{C}} = 3.73 \text{ bar}
 $$
 
 Explain your results here.
