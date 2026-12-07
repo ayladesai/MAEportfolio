@@ -187,13 +187,14 @@ $$
 
 #### State summary
 
-| State | Phase description | P (bar) | T (°C) | h (kJ/kg) | s (kJ/(kg·K)) |
-|---|---|---|---|---|---|
-| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 | 1.5987 |
-| 2 | Superheated vapor, actual compressor outlet | 13.02 | – | 395.91 | – |
-| 2s | Two-phase mixture, isentropic compressor outlet ($$x_{2s} = 0.972$$) | 13.02 | 50 | 388.56 | 1.5987 |
-| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | – |
-| 4 | Two-phase mixture, expansion valve outlet ($$x_4 = 0.396$$) | 3.73 | 5 | 269.85 | – |
+| State | Phase | P (bar) | T (°C) | v (m³/kg) | h (kJ/kg) | s (kJ/kg·K) |
+|:---:|---|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor | 3.73 | 5 | 0.0482 | 366.52 | 1.5987 |
+| 2 | Superheated vapor | 13.02 | – | – | 395.91 | – |
+| 2s | Two-phase, x = 0.972 | 13.02 | 50 | – | 388.56 | 1.5987 |
+| 3 | Saturated liquid | 13.02 | 50 | – | 269.85 | – |
+| 4 | Two-phase, x = 0.396 | 3.73 | 5 | – | 269.85 | – |
+{: .state-table}
 
 A dash marks a value that wasn't needed for the analysis. State 2 is superheated because $$h_2 = 395.91 \text{ kJ/kg}$$ is greater than $$h_g = 391.98 \text{ kJ/kg}$$ at 50 °C.
 

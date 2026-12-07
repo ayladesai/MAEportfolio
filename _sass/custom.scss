@@ -139,7 +139,21 @@ main th, main td {
   overflow-wrap: anywhere;
 }
 
-main th { font-weight: 600; }
+main th { font-weight: 600; overflow-wrap: normal; }
+
+// Property tables: keep every header and number on one line, and line the
+// numbers up on the right so their decimal places sit in a column.
+.state-table th,
+.state-table td { white-space: nowrap; padding-right: $s-3; }
+.state-table td { font-variant-numeric: tabular-nums; }
+.state-table th:last-child,
+.state-table td:last-child { padding-right: 0; }
+
+// On a phone the table is wider than the screen, so let it scroll sideways
+// rather than squeezing the columns.
+@media (max-width: 576px) {
+  .state-table { display: block; overflow-x: auto; }
+}
 
 // Bootstrap puts no limit on the width of a picture, so a photo straight from a
 // phone runs off the side of the page. This stops that, everywhere.
