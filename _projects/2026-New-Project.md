@@ -274,3 +274,17 @@ $$
 $$
 
 where $$X$$ is the quantity in that row.
+
+#### Summary of results
+
+We can see that for both the mass flow rate (+33.7%) and the compressor intake volumetric flow rate (+14.5%), switching to the R-1234yf refrigerant causes an increase in the necessary system flow rates. Since the volumetric flow rate increases while the system's volumetric efficiency and speed remain constant, according to
+
+$$
+\dot{V}_1 = \eta_v V_d N
+$$
+
+the volumetric displacement must increase to maintain the same cooling capacity. Compressor power increases by 10.6% as a result of the switch to the new refrigerant. The coefficient of performance, on the other hand, decreases by 9.6% as a result of the change. The condenser must reject heat at a slightly higher rate, 2.3% higher than for R-134a. The evaporator pressure increases by 2.9% and the condenser pressure decreases by 1.3%.
+
+#### Necessary changes to the system's hardware
+
+The compressor must be designed to accommodate the higher volumetric flow rate, and will also need to draw more power. Thus, the compressor may need resizing to accommodate this larger flow rate. The expansion valve has a significant increase in mass flow rate across it, which would involve increasing the size of its orifice. In addition, most valves are specified to operate on a specific saturation curve, meaning that the expansion valve must be suited to function with R-1234yf.
