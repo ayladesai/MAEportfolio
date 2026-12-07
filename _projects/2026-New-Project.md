@@ -1,9 +1,7 @@
 ---
 layout: project
-title: New Project
-description: Course or one-line summary goes here
-technologies:
-  - Autodesk Fusion
+title: 1234f Refrigerator
+description: Redesigning a refrigeration cycle to use a 1234f refrigerant.
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
 imagealt: Describe the main image here for screen readers
