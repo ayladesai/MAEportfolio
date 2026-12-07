@@ -177,4 +177,18 @@ $$
 q_e = h_1 - h_4 = 366.520 - 269.85 = 96.67 \text{ kJ/kg}
 $$
 
+#### Refrigerant mass flow rate
+
+The evaporator cooling capacity is the mass flow rate times the refrigeration effect:
+
+$$
+\dot{Q}_e = \dot{m}\,q_e
+$$
+
+Solving for the mass flow rate:
+
+$$
+\dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50 \text{ kW}}{96.67 \text{ kJ/kg}} = 0.06724 \text{ kg/s}
+$$
+
 ### Part D: Evaluate the conversion
