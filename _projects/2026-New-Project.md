@@ -203,4 +203,10 @@ $$
 COP_R = \frac{\dot{Q}_e}{\dot{W}_c} = \frac{6.50 \text{ kW}}{1.98 \text{ kW}} = 3.28
 $$
 
+#### Condenser heat-rejection rate
+
+$$
+\dot{Q}_c = \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.98 \text{ kW} = 8.48 \text{ kW}
+$$
+
 ### Part D: Evaluate the conversion
