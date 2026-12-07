@@ -209,4 +209,10 @@ $$
 \dot{Q}_c = \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.98 \text{ kW} = 8.48 \text{ kW}
 $$
 
+#### Compressor inlet volumetric flow rate
+
+$$
+\dot{V}_1 = \dot{m}\,v_1 = (0.06724)(0.0482) = 0.003241 \text{ m}^3\text{/s} = 11.67 \text{ m}^3\text{/h}
+$$
+
 ### Part D: Evaluate the conversion
