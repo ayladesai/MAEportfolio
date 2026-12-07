@@ -60,6 +60,8 @@ The original R-134a system is the baseline the new refrigerant is compared again
 
 ## Analysis
 
+Each calculation carries unrounded values from earlier steps. Only the final result is rounded to three significant figures and boxed.
+
 ### Part A: Determine the R-1234yf operating pressures
 
 Determine the evaporator pressure of R-1234yf at 5 °C:
@@ -77,13 +79,13 @@ $$
 The compressor pressure ratio for R-1234yf:
 
 $$
-r_{1234yf} = \frac{P_{cond}}{P_{evap}} = \frac{13.02 \text{ bar}}{3.73 \text{ bar}} = 3.49
+r_{1234yf} = \frac{P_{cond}}{P_{evap}} = \frac{13.02 \text{ bar}}{3.73 \text{ bar}} = 3.490617 \approx \boxed{3.49}
 $$
 
 The compressor pressure ratio for R-134a, at the same saturation temperatures:
 
 $$
-r_{134a} = \frac{13.189 \text{ bar}}{3.626 \text{ bar}} = 3.64
+r_{134a} = \frac{13.189 \text{ bar}}{3.626 \text{ bar}} = 3.637341 \approx \boxed{3.64}
 $$
 
 Percent difference between the two, relative to R-134a:
@@ -91,8 +93,8 @@ Percent difference between the two, relative to R-134a:
 $$
 \begin{aligned}
 \%\,\text{difference} &= \frac{r_{134a} - r_{1234yf}}{r_{134a}} \times 100\% \\
-&= \frac{3.6373 - 3.4906}{3.6373} \times 100\% \\
-&= 4.03\%
+&= \frac{3.637341 - 3.490617}{3.637341} \times 100\% \\
+&= 4.03385\% \approx \boxed{4.03\%}
 \end{aligned}
 $$
 
@@ -126,7 +128,7 @@ $$
 \begin{aligned}
 x_4 &= \frac{h_3 - h_f}{h_g - h_f} \\
 &= \frac{269.85 \text{ kJ/kg} - 206.51 \text{ kJ/kg}}{366.52 \text{ kJ/kg} - 206.51 \text{ kJ/kg}} \\
-&= 0.396
+&= 0.395850 \approx \boxed{0.396}
 \end{aligned}
 $$
 
@@ -153,7 +155,7 @@ $$
 \begin{aligned}
 x_{2s} &= \frac{s_{2s} - s_f}{s_g - s_f} \\
 &= \frac{1.5987 \text{ kJ/(kg·K)} - 1.2312 \text{ kJ/(kg·K)}}{1.6092 \text{ kJ/(kg·K)} - 1.2312 \text{ kJ/(kg·K)}} \\
-&= 0.972
+&= 0.972222 \approx \boxed{0.972}
 \end{aligned}
 $$
 
@@ -162,8 +164,8 @@ The enthalpy at state 2s is then:
 $$
 \begin{aligned}
 h_{2s} &= h_f + x_{2s}\,(h_g - h_f) \\
-&= 269.85 \text{ kJ/kg} + 0.972\,(391.98 \text{ kJ/kg} - 269.85 \text{ kJ/kg}) \\
-&= 388.56 \text{ kJ/kg}
+&= 269.85 \text{ kJ/kg} + 0.972222\,(391.98 \text{ kJ/kg} - 269.85 \text{ kJ/kg}) \\
+&= 388.5875 \text{ kJ/kg} \approx \boxed{389 \text{ kJ/kg}}
 \end{aligned}
 $$
 
@@ -180,8 +182,8 @@ Solving for $$h_2$$:
 $$
 \begin{aligned}
 h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
-&= 366.52 \text{ kJ/kg} + \frac{388.56 \text{ kJ/kg} - 366.52 \text{ kJ/kg}}{0.75} \\
-&= 395.91 \text{ kJ/kg}
+&= 366.52 \text{ kJ/kg} + \frac{388.5875 \text{ kJ/kg} - 366.52 \text{ kJ/kg}}{0.75} \\
+&= 395.9433 \text{ kJ/kg} \approx \boxed{396 \text{ kJ/kg}}
 \end{aligned}
 $$
 
@@ -190,20 +192,20 @@ $$
 | State | Phase | P (bar) | T (°C) | v (m³/kg) | h (kJ/kg) | s (kJ/kg·K) |
 |:---:|---|---:|---:|---:|---:|---:|
 | 1 | Saturated vapor | 3.73 | 5 | 0.0482 | 366.52 | 1.5987 |
-| 2 | Superheated vapor | 13.02 | – | – | 395.91 | – |
-| 2s | Two-phase, x = 0.972 | 13.02 | 50 | – | 388.56 | 1.5987 |
+| 2 | Superheated vapor | 13.02 | – | – | 396 | – |
+| 2s | Two-phase, x = 0.972 | 13.02 | 50 | – | 389 | 1.5987 |
 | 3 | Saturated liquid | 13.02 | 50 | – | 269.85 | – |
 | 4 | Two-phase, x = 0.396 | 3.73 | 5 | – | 269.85 | – |
 {: .state-table}
 
-A dash marks a value that wasn't needed for the analysis. State 2 is superheated because $$h_2 = 395.91 \text{ kJ/kg}$$ is greater than $$h_g = 391.98 \text{ kJ/kg}$$ at 50 °C.
+A dash marks a value that wasn't needed for the analysis. State 2 is superheated because $$h_2 = 396 \text{ kJ/kg}$$ is greater than $$h_g = 391.98 \text{ kJ/kg}$$ at 50 °C.
 
 ### Part C: Calculate R-1234yf system performance
 
 #### Refrigeration effect
 
 $$
-q_e = h_1 - h_4 = 366.520 \text{ kJ/kg} - 269.85 \text{ kJ/kg} = 96.67 \text{ kJ/kg}
+q_e = h_1 - h_4 = 366.520 \text{ kJ/kg} - 269.85 \text{ kJ/kg} = 96.67 \text{ kJ/kg} \approx \boxed{96.7 \text{ kJ/kg}}
 $$
 
 #### Refrigerant mass flow rate
@@ -217,7 +219,7 @@ $$
 Solving for the mass flow rate:
 
 $$
-\dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50 \text{ kW}}{96.67 \text{ kJ/kg}} = 0.06724 \text{ kg/s}
+\dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50 \text{ kW}}{96.67 \text{ kJ/kg}} = 0.0672391 \text{ kg/s} \approx \boxed{0.0672 \text{ kg/s}}
 $$
 
 #### Compressor power
@@ -225,21 +227,21 @@ $$
 $$
 \begin{aligned}
 \dot{W}_c &= \dot{m}\,(h_2 - h_1) \\
-&= (0.06724 \text{ kg/s})(395.91 \text{ kJ/kg} - 366.52 \text{ kJ/kg}) \\
-&= 1.98 \text{ kW}
+&= (0.0672391 \text{ kg/s})(395.9433 \text{ kJ/kg} - 366.52 \text{ kJ/kg}) \\
+&= 1.978397 \text{ kW} \approx \boxed{1.98 \text{ kW}}
 \end{aligned}
 $$
 
 #### Coefficient of performance
 
 $$
-COP_R = \frac{\dot{Q}_e}{\dot{W}_c} = \frac{6.50 \text{ kW}}{1.98 \text{ kW}} = 3.28
+COP_R = \frac{\dot{Q}_e}{\dot{W}_c} = \frac{6.50 \text{ kW}}{1.978397 \text{ kW}} = 3.285488 \approx \boxed{3.29}
 $$
 
 #### Condenser heat-rejection rate
 
 $$
-\dot{Q}_c = \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.98 \text{ kW} = 8.48 \text{ kW}
+\dot{Q}_c = \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.978397 \text{ kW} = 8.478397 \text{ kW} \approx \boxed{8.48 \text{ kW}}
 $$
 
 #### Compressor inlet volumetric flow rate
@@ -247,8 +249,9 @@ $$
 $$
 \begin{aligned}
 \dot{V}_1 &= \dot{m}\,v_1 \\
-&= (0.06724 \text{ kg/s})(0.0482 \text{ m}^3\text{/kg}) \\
-&= 0.003241 \text{ m}^3\text{/s} = 11.67 \text{ m}^3\text{/h}
+&= (0.0672391 \text{ kg/s})(0.0482 \text{ m}^3\text{/kg}) \\
+&= 0.00324092 \text{ m}^3\text{/s} \approx \boxed{0.00324 \text{ m}^3\text{/s}} \\
+&= 11.66732 \text{ m}^3\text{/h} \approx \boxed{11.7 \text{ m}^3\text{/h}}
 \end{aligned}
 $$
 
@@ -256,18 +259,18 @@ $$
 
 | Quantity | R-134a | R-1234yf | Change |
 |---|---:|---:|---:|
-| Evaporator pressure (bar) | 3.626 | 3.73 | +2.9% |
-| Condenser pressure (bar) | 13.189 | 13.02 | −1.3% |
-| Compressor pressure ratio | 3.64 | 3.49 | −4.0% |
-| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | −25.2% |
-| Mass flow rate (kg/s) | 0.05031 | 0.06724 | +33.7% |
-| Compressor power (kW) | 1.79 | 1.98 | +10.6% |
-| Cooling COP | 3.63 | 3.28 | −9.6% |
-| Condenser heat rejection (kW) | 8.29 | 8.48 | +2.3% |
-| Compressor inlet volume flow (m³/h) | 10.19 | 11.67 | +14.5% |
+| Evaporator pressure (bar) | 3.626 | 3.73 | +2.87% |
+| Condenser pressure (bar) | 13.189 | 13.02 | −1.28% |
+| Compressor pressure ratio | 3.64 | 3.49 | −4.03% |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.7 | −25.2% |
+| Mass flow rate (kg/s) | 0.05031 | 0.0672 | +33.6% |
+| Compressor power (kW) | 1.79 | 1.98 | +10.5% |
+| Cooling COP | 3.63 | 3.29 | −9.49% |
+| Condenser heat rejection (kW) | 8.29 | 8.48 | +2.27% |
+| Compressor inlet volume flow (m³/h) | 10.19 | 11.7 | +14.5% |
 {: .state-table}
 
-Each change is measured from R-134a:
+Each change is measured from R-134a, using the unrounded R-1234yf values:
 
 $$
 \%\,\text{change} = \frac{X_{1234yf} - X_{134a}}{X_{134a}} \times 100\%
@@ -277,7 +280,7 @@ where $$X$$ is the quantity in that row.
 
 #### Summary of results
 
-We can see that for both the mass flow rate (+33.7%) and the compressor intake volumetric flow rate (+14.5%), switching to the R-1234yf refrigerant causes an increase in the necessary system flow rates. Since the volumetric flow rate increases while the system's volumetric efficiency and speed remain constant, according to
+We can see that for both the mass flow rate (+33.6%) and the compressor intake volumetric flow rate (+14.5%), switching to the R-1234yf refrigerant causes an increase in the necessary system flow rates. Since the volumetric flow rate increases while the system's volumetric efficiency and speed remain constant, according to
 
 $$
 \dot{V}_1 = \eta_v V_d N
@@ -286,10 +289,10 @@ $$
 the volumetric displacement must increase to maintain the same cooling capacity. Because the speed and volumetric efficiency are the same for both refrigerants, the ratio of the required displacements equals the ratio of the volumetric flow rates:
 
 $$
-\frac{V_{d,1234yf}}{V_{d,134a}} = \frac{\dot{V}_{1,1234yf}}{\dot{V}_{1,134a}} = \frac{11.67 \text{ m}^3\text{/h}}{10.19 \text{ m}^3\text{/h}} = 1.145
+\frac{V_{d,1234yf}}{V_{d,134a}} = \frac{\dot{V}_{1,1234yf}}{\dot{V}_{1,134a}} = \frac{11.66732 \text{ m}^3\text{/h}}{10.19 \text{ m}^3\text{/h}} = 1.144978 \approx \boxed{1.14}
 $$
 
-so the compressor needs about 14.5% more displacement. Compressor power increases by 10.6% as a result of the switch to the new refrigerant. The coefficient of performance, on the other hand, decreases by 9.6% as a result of the change. The condenser must reject heat at a slightly higher rate, 2.3% higher than for R-134a. The evaporator pressure increases by 2.9% and the condenser pressure decreases by 1.3%.
+so the compressor needs about 14.5% more displacement. Compressor power increases by 10.5% as a result of the switch to the new refrigerant. The coefficient of performance, on the other hand, decreases by 9.49% as a result of the change. The condenser must reject heat at a slightly higher rate, 2.27% higher than for R-134a. The evaporator pressure increases by 2.87% and the condenser pressure decreases by 1.28%.
 
 #### Necessary changes to the system's hardware
 
