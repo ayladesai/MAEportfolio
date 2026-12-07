@@ -283,7 +283,13 @@ $$
 \dot{V}_1 = \eta_v V_d N
 $$
 
-the volumetric displacement must increase to maintain the same cooling capacity. Compressor power increases by 10.6% as a result of the switch to the new refrigerant. The coefficient of performance, on the other hand, decreases by 9.6% as a result of the change. The condenser must reject heat at a slightly higher rate, 2.3% higher than for R-134a. The evaporator pressure increases by 2.9% and the condenser pressure decreases by 1.3%.
+the volumetric displacement must increase to maintain the same cooling capacity. Because the speed and volumetric efficiency are the same for both refrigerants, the ratio of the required displacements equals the ratio of the volumetric flow rates:
+
+$$
+\frac{V_{d,1234yf}}{V_{d,134a}} = \frac{\dot{V}_{1,1234yf}}{\dot{V}_{1,134a}} = \frac{11.67 \text{ m}^3\text{/h}}{10.19 \text{ m}^3\text{/h}} = 1.145
+$$
+
+so the compressor needs about 14.5% more displacement. Compressor power increases by 10.6% as a result of the switch to the new refrigerant. The coefficient of performance, on the other hand, decreases by 9.6% as a result of the change. The condenser must reject heat at a slightly higher rate, 2.3% higher than for R-134a. The evaporator pressure increases by 2.9% and the condenser pressure decreases by 1.3%.
 
 #### Necessary changes to the system's hardware
 
