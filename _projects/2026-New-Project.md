@@ -69,7 +69,11 @@ $$
 
 #### State 4
 
-Expansion valve exit. Values go here.
+Expansion valve exit. The throttling process keeps enthalpy constant, so $$h_4 = h_3 = 269.85$$ kJ/kg. The quality at state 4 is then:
+
+$$
+x_4 = \frac{h_3 - h_f}{h_g - h_f} = \frac{269.85 - 206.51}{366.52 - 206.51} = 0.396
+$$
 
 #### State 2
 
