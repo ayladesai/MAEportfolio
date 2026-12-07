@@ -171,4 +171,10 @@ $$
 
 ### Part C: Calculate R-1234yf system performance
 
+#### Refrigeration effect
+
+$$
+q_e = h_1 - h_4 = 366.520 - 269.85 = 96.67 \text{ kJ/kg}
+$$
+
 ### Part D: Evaluate the conversion
