@@ -191,4 +191,10 @@ $$
 \dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50 \text{ kW}}{96.67 \text{ kJ/kg}} = 0.06724 \text{ kg/s}
 $$
 
+#### Compressor power
+
+$$
+\dot{W}_c = \dot{m}\,(h_2 - h_1) = (0.06724)(395.91 - 366.52) = 1.98 \text{ kW}
+$$
+
 ### Part D: Evaluate the conversion
