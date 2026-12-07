@@ -185,6 +185,18 @@ h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
 \end{aligned}
 $$
 
+#### State summary
+
+| State | Phase description | P (bar) | T (°C) | h (kJ/kg) | s (kJ/(kg·K)) |
+|---|---|---|---|---|---|
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 | 1.5987 |
+| 2 | Superheated vapor, actual compressor outlet | 13.02 | – | 395.91 | – |
+| 2s | Two-phase mixture, isentropic compressor outlet ($$x_{2s} = 0.972$$) | 13.02 | 50 | 388.56 | 1.5987 |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | – |
+| 4 | Two-phase mixture, expansion valve outlet ($$x_4 = 0.396$$) | 3.73 | 5 | 269.85 | – |
+
+A dash marks a value that wasn't needed for the analysis. State 2 is superheated because $$h_2 = 395.91 \text{ kJ/kg}$$ is greater than $$h_g = 391.98 \text{ kJ/kg}$$ at 50 °C.
+
 ### Part C: Calculate R-1234yf system performance
 
 #### Refrigeration effect
