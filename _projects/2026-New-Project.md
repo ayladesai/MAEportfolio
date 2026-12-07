@@ -61,7 +61,11 @@ $$
 
 #### State 3
 
-Condenser exit. Values go here.
+Condenser exit. The refrigerant is a saturated liquid, so:
+
+$$
+h_3 = 269.85 \text{ kJ/kg}
+$$
 
 #### State 4
 
