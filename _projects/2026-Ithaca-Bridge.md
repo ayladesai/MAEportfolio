@@ -295,3 +295,7 @@ Now we can solve each joint.
 <figure class="figure">
   <img src="{{ '/assets/images/unit-load-joints-a-c-b.png' | relative_url }}" style="background: #fff; max-width: 645px; margin: 0 auto" alt="Handwritten unit load method of joints for joints A, C and B. Joint A: Ay + F_AB sin theta = 0 gives F_AB = −0.5 / (2/2.5) = −0.625 kN, and F_AC = −F_AB cos theta = −(−0.625)(1.5/2.5) = 0.375 kN. Joint C: F_BC = 0 and F_AC = F_CD = 0.375 kN. Joint B: F_BD = (−F_AB sin theta − F_BC) / sin theta = (−(−0.625)(2/2.5) − 0) / (2/2.5) = 0.625 kN, and F_BE = F_AB cos theta − F_BD cos theta = (−0.625)(1.5/2.5) − (0.625)(1.5/2.5) = −0.75 kN.">
 </figure>
+
+<figure class="figure">
+  <img src="{{ '/assets/images/unit-load-joints-d-e-f.png' | relative_url }}" style="background: #fff; max-width: 468px; margin: 0 auto" alt="Handwritten unit load method of joints for joints D, E and F. Joint D: F_DE = −F_BD sin theta = −(0.625)(2/2.5) = −0.5 kN, and F_DF = F_CD + F_BD cos theta = 0.375 + (0.625)(1.5/2.5) = 0.75 kN. Joint E: F_EF = −F_DE / sin theta = 0.5 / (2/2.5) = 0.625 kN, and F_EG = F_BE − F_EF cos theta = −0.75 − (0.625)(1.5/2.5) = −1.125 kN. Joint F: F_FG = −F_EF sin theta = −(0.625)(2/2.5) = −0.5 kN, and F_FH = F_DF + F_EF cos theta = 0.75 + (0.625)(1.5/2.5) = 1.125 kN.">
+</figure>
