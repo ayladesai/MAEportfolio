@@ -87,3 +87,7 @@ Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use th
 <figure class="figure">
   <img src="{{ '/assets/images/joint-e.png' | relative_url }}" style="background: #fff; max-width: 739px; margin: 0 auto" alt="Handwritten method of joints at joint E. Free-body diagram with F_BE to the left, F_EG to the right, F_DE downward and F_EF angled down to the right. Sum of forces in y: −F_DE − F_EF sin theta = 0, so F_EF = −F_DE / sin theta = 2.8125 / (2/2.5) = 3.515625 kN. Sum of forces in x: F_EG + F_EF cos theta − F_BE = 0, so F_EG = F_BE − F_EF cos theta = −8.4375 − (3.515625)(1.5/2.5) = −10.546875 kN.">
 </figure>
+
+<figure class="figure">
+  <img src="{{ '/assets/images/joint-f.png' | relative_url }}" style="background: #fff; max-width: 979px; margin: 0 auto" alt="Handwritten method of joints at joint F. Free-body diagram with F_EF angled up to the left, F_FG upward, F_DF to the left, F_FH to the right and the joint load F downward. Sum of forces in y: F_FG + F_EF sin theta − F = 0, so F_FG = F − F_EF sin theta = 1.875 − (3.515625)(2/2.5) = −0.9375 kN. Sum of forces in x: F_FH − F_EF cos theta − F_DF = 0, so F_FH = F_DF + F_EF cos theta = 8.4375 + (3.515625)(1.5/2.5) = 10.546875 kN.">
+</figure>
