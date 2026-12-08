@@ -51,8 +51,6 @@ Since the bridge is constructed by connecting two identical halves, I will assum
 $$
 \begin{aligned}
 F_{total} &= wL \\
-w &= \frac{F_{total}}{L} \\
-&= \frac{15 \text{ kN}}{12 \text{ m}} \\
-&= 1.25 \text{ kN/m}
+w &= \frac{F_{total}}{L} = \frac{15 \text{ kN}}{12 \text{ m}} = 1.25 \text{ kN/m}
 \end{aligned}
 $$ 
