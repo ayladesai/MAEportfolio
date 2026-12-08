@@ -354,3 +354,9 @@ Using $$E = 200$$ GPa for structural steel, the forces with self-weight from the
 | HI | 0.0 | 2.0 | 0.000 | 1.00 × 10⁻⁶ | 1 | 0.0000 |
 | **Total** | | | | | | **19.79** |
 {: .state-table .member-table}
+
+Summing the contributions, we get:
+
+$$
+\delta_H = 19.79 \text{ mm}
+$$
