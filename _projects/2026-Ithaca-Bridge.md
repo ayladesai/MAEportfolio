@@ -3,7 +3,7 @@ layout: project
 title: Ithaca Bridge
 description: Advanced Statics Project
 technologies:
-  - Autodesk Fusion
+  - Onshape
 featured: true   # change to true to always show this project on your home page
 ---
 
@@ -31,3 +31,6 @@ featured: true   # change to true to always show this project on your home page
 ## Find
 
 A suitable truss design that satisfies all of these conditions and minimizes weight.
+
+## Design and Analysis
+To start designing this truss, I wanted to take inspiration from trusses that have already been engineered. We can see in figures 1 and 2 that most trusses are made of two-force members linked to form triangles then connected on the top or bottom by straight members for simplicity. They are also usually symmetric, and feature the same pattern on both sides.
