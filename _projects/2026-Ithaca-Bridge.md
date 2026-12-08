@@ -362,3 +362,5 @@ $$
 $$
 
 Since 19.79 mm is less than the 25 mm deflection limit, this truss passes the maximum deflection requirement.
+
+## Conclusion
