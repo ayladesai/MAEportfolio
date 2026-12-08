@@ -429,6 +429,39 @@ main {
   }
 }
 
+// Numbered figures with a caption. A .figure-row puts several side by side;
+// give each figure a flex value equal to its image's width / height so the
+// images come out the same height.
+.figure {
+  margin: $s-4 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    margin-top: $s-1;
+    color: $muted;
+    font-size: .9375rem;
+    text-align: center;
+  }
+}
+
+.figure-row {
+  display: flex;
+  gap: $s-3;
+  margin: $s-4 0;
+
+  .figure {
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0;
+  }
+}
+
 // Code, as in the example project.
 .highlight {
   background-color: #2d2d2d;
@@ -487,6 +520,9 @@ main {
     max-width: 100%;
     margin: $s-3 0;
   }
+
+  // Side-by-side figures are too small on a phone, so they stack.
+  .figure-row { flex-direction: column; }
 }
 
 @media print {
