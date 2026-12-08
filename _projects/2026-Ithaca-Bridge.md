@@ -135,3 +135,5 @@ $$
 A &= \frac{F}{\sigma_{allow}}
 \end{aligned}
 $$
+
+We can then plug in all of the internal force values found above.
