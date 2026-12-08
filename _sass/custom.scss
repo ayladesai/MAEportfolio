@@ -149,10 +149,11 @@ main th { font-weight: 600; overflow-wrap: normal; }
 .state-table th:last-child,
 .state-table td:last-child { padding-right: 0; }
 
-// Grouped tables: the first column names a group only on the group's first
-// row, so draw a darker line above that row to set each group apart.
-.member-table td:first-child { font-weight: 600; }
-.member-table tr:has(td:first-child:not(:empty)) td { border-top: 1px solid $muted; }
+// Member force table: the forces are right-aligned and the sense is
+// left-aligned, so put a wide gap between them to keep them from running
+// together.
+.member-table th:last-child,
+.member-table td:last-child { padding-left: $s-6; }
 
 // On a phone the table is wider than the screen, so let it scroll sideways
 // rather than squeezing the columns.

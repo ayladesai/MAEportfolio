@@ -104,21 +104,21 @@ Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use th
 
 Members in mirrored positions on the right half carry the same force as their counterparts on the left half. Forces are rounded to three decimal places.
 
-| Member type | Members | Force (kN) | Sense |
-|---|---|---:|---|
-| Top chord | $$F_{BE} = F_{MO}$$ | 8.438 | Compression |
-| | $$F_{EG} = F_{KM}$$ | 10.547 | Compression |
-| | $$F_{GI} = F_{IK}$$ | 11.250 | Compression |
-| Bottom chord | $$F_{AC} = F_{NP}$$ | 4.922 | Tension |
-| | $$F_{CD} = F_{LN}$$ | 4.922 | Tension |
-| | $$F_{DF} = F_{JL}$$ | 8.438 | Tension |
-| | $$F_{FH} = F_{HJ}$$ | 10.547 | Tension |
-| End post | $$F_{AB} = F_{OP}$$ | 8.203 | Compression |
-| Diagonal | $$F_{BD} = F_{LO}$$ | 5.859 | Tension |
-| | $$F_{EF} = F_{JM}$$ | 3.516 | Tension |
-| | $$F_{GH} = F_{HK}$$ | 1.172 | Tension |
-| Vertical | $$F_{BC} = F_{NO}$$ | 1.875 | Tension |
-| | $$F_{DE} = F_{LM}$$ | 2.813 | Compression |
-| | $$F_{FG} = F_{JK}$$ | 0.938 | Compression |
-| | $$F_{HI}$$ | 0.000 | Zero-force |
+| Members | Force (kN) | Sense |
+|---|---:|---|
+| $$F_{BE} = F_{MO}$$ | 8.438 | Compression |
+| $$F_{EG} = F_{KM}$$ | 10.547 | Compression |
+| $$F_{GI} = F_{IK}$$ | 11.250 | Compression |
+| $$F_{AC} = F_{NP}$$ | 4.922 | Tension |
+| $$F_{CD} = F_{LN}$$ | 4.922 | Tension |
+| $$F_{DF} = F_{JL}$$ | 8.438 | Tension |
+| $$F_{FH} = F_{HJ}$$ | 10.547 | Tension |
+| $$F_{AB} = F_{OP}$$ | 8.203 | Compression |
+| $$F_{BD} = F_{LO}$$ | 5.859 | Tension |
+| $$F_{EF} = F_{JM}$$ | 3.516 | Tension |
+| $$F_{GH} = F_{HK}$$ | 1.172 | Tension |
+| $$F_{BC} = F_{NO}$$ | 1.875 | Tension |
+| $$F_{DE} = F_{LM}$$ | 2.813 | Compression |
+| $$F_{FG} = F_{JK}$$ | 0.938 | Compression |
+| $$F_{HI}$$ | 0.000 | Zero-force |
 {: .state-table .member-table}
