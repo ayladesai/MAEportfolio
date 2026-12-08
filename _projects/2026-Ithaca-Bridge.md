@@ -204,7 +204,7 @@ Using these equations, the mass and weight of each beam are:
 
 Counting both halves, the total mass of one truss is 18.467 kg, which weighs 181.16 N.
 
-If we assume the self-weight acts like a distributed load across the whole truss, the total force scales up by:
+If we assume the self-weight is uniformly distributed across the joints, in the same fashion as the deck load, the total force scales up by:
 
 $$
 k = \frac{15 \text{ kN} + 0.18116 \text{ kN}}{15 \text{ kN}} = 1.01208
