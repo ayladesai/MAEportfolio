@@ -274,3 +274,5 @@ $$
 | $$F_{FG} = F_{JK}$$ | 0.938 | 0.950 | 9.00 | 105.531 | 2.369 |
 | $$F_{HI}$$ | 0.000 | 0.000 | 1.00 | 0.000 | – |
 {: .state-table .member-table}
+
+We can see that the lowest factor of safety is 2.064, which is greater than 2, so we meet that requirement. The design has a total mass of 20.04 kg per truss, or 40.07 kg for the whole bridge. The last thing to check is beam deflection.
