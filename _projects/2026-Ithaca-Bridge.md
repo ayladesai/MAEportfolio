@@ -46,4 +46,13 @@ To start designing this truss, I wanted to take inspiration from trusses that ha
   </figure>
 </div>
 
-Since the bridge is constructed by connecting two identical halves, I will assume that each half will endure half of the structural load, 15 kN. 
+Since the bridge is constructed by connecting two identical halves, I will assume that each half will endure half of the structural load, 15 kN.
+
+$$
+\begin{aligned}
+F_{total} &= wL \\
+w &= \frac{F_{total}}{L} \\
+&= \frac{15 \text{ kN}}{12 \text{ m}} \\
+&= \boxed{1.25 \text{ kN/m}}
+\end{aligned}
+$$ 
