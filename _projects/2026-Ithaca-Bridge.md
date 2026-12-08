@@ -59,3 +59,5 @@ $$
   <img src="{{ '/assets/images/truss-free-body-diagram.png' | relative_url }}" style="background: #fff" alt="Free-body diagram of one side truss, 12 m long and 2 m tall. Bottom joints A, C, D, F, H, J, L, N and P and top joints B, E, G, I, K, M and O are spaced a = 1.5 m apart, with diagonals b = 2.5 m and verticals c = 2 m. A pin support at A gives reactions Ax and Ay, a roller at P gives Py, and a distributed load w = 1.25 kN/m acts downward along the bottom chord.">
   <figcaption>Figure 3</figcaption>
 </figure>
+
+First, we need to solve for the support reactions $$A_x$$, $$A_y$$ and $$P_y$$ using $$\Sigma F = 0$$ and $$\Sigma M = 0$$.
