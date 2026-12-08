@@ -149,6 +149,11 @@ main th { font-weight: 600; overflow-wrap: normal; }
 .state-table th:last-child,
 .state-table td:last-child { padding-right: 0; }
 
+// Grouped tables: the first column names a group only on the group's first
+// row, so draw a darker line above that row to set each group apart.
+.member-table td:first-child { font-weight: 600; }
+.member-table tr:has(td:first-child:not(:empty)) td { border-top: 1px solid $muted; }
+
 // On a phone the table is wider than the screen, so let it scroll sideways
 // rather than squeezing the columns.
 @media (max-width: 576px) {
