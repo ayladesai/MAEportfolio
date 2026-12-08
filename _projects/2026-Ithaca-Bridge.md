@@ -209,3 +209,26 @@ If we assume the self-weight acts like a distributed load across the whole truss
 $$
 k = \frac{15 \text{ kN} + 0.18116 \text{ kN}}{15 \text{ kN}} = 1.01208
 $$
+
+Multiplying each minimum area by $$k$$ gives the new minimum cross-sectional areas:
+
+| Members | Original area (mm²) | Scaled area (mm²) |
+|---|---:|---:|
+| $$A_{BE} = A_{MO}$$ | 67.500 | 68.315 |
+| $$A_{EG} = A_{KM}$$ | 84.375 | 85.394 |
+| $$A_{GI} = A_{IK}$$ | 90.000 | 91.087 |
+| $$A_{AC} = A_{NP}$$ | 39.375 | 39.851 |
+| $$A_{CD} = A_{LN}$$ | 39.375 | 39.851 |
+| $$A_{DF} = A_{JL}$$ | 67.500 | 68.315 |
+| $$A_{FH} = A_{HJ}$$ | 84.375 | 85.394 |
+| $$A_{AB} = A_{OP}$$ | 65.625 | 66.418 |
+| $$A_{BD} = A_{LO}$$ | 46.875 | 47.441 |
+| $$A_{EF} = A_{JM}$$ | 28.125 | 28.465 |
+| $$A_{GH} = A_{HK}$$ | 9.375 | 9.488 |
+| $$A_{BC} = A_{NO}$$ | 15.000 | 15.181 |
+| $$A_{DE} = A_{LM}$$ | 22.500 | 22.772 |
+| $$A_{FG} = A_{JK}$$ | 7.500 | 7.591 |
+| $$A_{HI}$$ | 1.000 | 1.000 |
+{: .state-table .member-table}
+
+Beam HI still carries no force, so it keeps its 1 mm side length.
