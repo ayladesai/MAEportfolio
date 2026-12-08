@@ -289,3 +289,5 @@ Now we can solve for the support reactions $$A_x$$, $$A_y$$ and $$P_y$$ under th
 <figure class="figure">
   <img src="{{ '/assets/images/unit-load-reactions.png' | relative_url }}" style="background: #fff; max-width: 463px; margin: 0 auto" alt="Handwritten unit load support reactions. Sum of forces in x gives Ax = 0. Sum of forces in y gives Ay = Py = 0.5 kN.">
 </figure>
+
+Now we can solve each joint.
