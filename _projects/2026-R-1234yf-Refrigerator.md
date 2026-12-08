@@ -221,16 +221,16 @@ $$
 
 #### State summary
 
-| State | Phase | P (bar) | T (°C) | v (m³/kg) | h (kJ/kg) | s (kJ/kg·K) |
-|:---:|---|---:|---:|---:|---:|---:|
-| 1 | Saturated vapor | 3.73 | 5 | 0.0482 | 366.52 | 1.5987 |
-| 2 | Superheated vapor | 13.02 | 53.2 | – | 396 | – |
-| 2s | Two-phase, x = 0.972 | 13.02 | 50 | – | 389 | 1.5987 |
-| 3 | Saturated liquid | 13.02 | 50 | – | 269.85 | – |
-| 4 | Two-phase, x = 0.396 | 3.73 | 5 | – | 269.85 | – |
+| State | Phase | x | P (bar) | T (°C) | v (m³/kg) | h (kJ/kg) | s (kJ/kg·K) |
+|:---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor | 1 | 3.73 | 5 | 0.0482 | 366.52 | 1.5987 |
+| 2s | Two-phase | 0.972 | 13.02 | 50 | – | 389 | 1.5987 |
+| 2 | Superheated vapor | – | 13.02 | 53.2 | – | 396 | – |
+| 3 | Saturated liquid | 0 | 13.02 | 50 | – | 269.85 | – |
+| 4 | Two-phase | 0.396 | 3.73 | 5 | – | 269.85 | – |
 {: .state-table}
 
-A dash marks a value that wasn't needed for the analysis.
+A dash marks a value that wasn't needed for the analysis. Quality has no meaning for state 2, since it is a superheated vapor.
 
 ### Part C: Calculate R-1234yf system performance
 
