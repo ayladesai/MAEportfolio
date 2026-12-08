@@ -276,3 +276,5 @@ $$
 {: .state-table .member-table}
 
 We can see that the lowest factor of safety is 2.064, which is greater than 2, so we meet that requirement. The design has a total mass of 20.04 kg per truss, or 40.07 kg for the whole bridge. The last thing to check is beam deflection.
+
+To analyze deflection in a truss, we can use the unit load method. This involves applying a 1 kN load at joint H and then finding the resulting force in every beam.
