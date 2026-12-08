@@ -180,3 +180,26 @@ $$
 where $$g = 9.81 \text{ m/s}^2$$.
 
 Since beam HI cannot actually have a side length of zero, we will give it a side length of 1 mm.
+
+Using these equations, the mass and weight of each beam are:
+
+| Members | Length (m) | Area (mm²) | Mass (kg) | Weight (N) |
+|---|---:|---:|---:|---:|
+| $$m_{BE} = m_{MO}$$ | 1.5 | 67.500 | 0.7958 | 7.8070 |
+| $$m_{EG} = m_{KM}$$ | 1.5 | 84.375 | 0.9948 | 9.7588 |
+| $$m_{GI} = m_{IK}$$ | 1.5 | 90.000 | 1.0611 | 10.4094 |
+| $$m_{AC} = m_{NP}$$ | 1.5 | 39.375 | 0.4642 | 4.5541 |
+| $$m_{CD} = m_{LN}$$ | 1.5 | 39.375 | 0.4642 | 4.5541 |
+| $$m_{DF} = m_{JL}$$ | 1.5 | 67.500 | 0.7958 | 7.8070 |
+| $$m_{FH} = m_{HJ}$$ | 1.5 | 84.375 | 0.9948 | 9.7588 |
+| $$m_{AB} = m_{OP}$$ | 2.5 | 65.625 | 1.2895 | 12.6503 |
+| $$m_{BD} = m_{LO}$$ | 2.5 | 46.875 | 0.9211 | 9.0359 |
+| $$m_{EF} = m_{JM}$$ | 2.5 | 28.125 | 0.5527 | 5.4216 |
+| $$m_{GH} = m_{HK}$$ | 2.5 | 9.375 | 0.1842 | 1.8072 |
+| $$m_{BC} = m_{NO}$$ | 2.0 | 15.000 | 0.2358 | 2.3132 |
+| $$m_{DE} = m_{LM}$$ | 2.0 | 22.500 | 0.3537 | 3.4698 |
+| $$m_{FG} = m_{JK}$$ | 2.0 | 7.500 | 0.1179 | 1.1566 |
+| $$m_{HI}$$ | 2.0 | 1.000 | 0.0157 | 0.1542 |
+{: .state-table .member-table}
+
+Counting both halves, the total mass of one truss is 18.467 kg, which weighs 181.16 N.
