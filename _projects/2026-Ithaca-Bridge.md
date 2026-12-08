@@ -36,8 +36,8 @@ A suitable truss design that satisfies all of these conditions and minimizes wei
 To start designing this truss, I wanted to take inspiration from trusses that have already been engineered. We can see in figures 1 and 2 that most trusses are made of two-force members linked to form triangles then connected on the top or bottom by straight members for simplicity. They are also usually symmetric, and feature the same pattern on both sides.
 
 <div class="figure-row">
-  <figure class="figure" style="flex-grow: 2.63">
-    <img src="{{ '/assets/images/pony-truss-bridge-over-dam.jpg' | relative_url }}" alt="Gray steel truss bridge crossing a river above a low dam spillway. Vertical posts and diagonal members form repeating triangles between straight top and bottom chords.">
+  <figure class="figure" style="flex-grow: 1.5">
+    <img src="{{ '/assets/images/through-truss-bridge.jpg' | relative_url }}" alt="Old rusted steel through-truss bridge over brush and trees. Vertical posts and diagonal members form repeating triangles between a straight top chord and the deck, with sloped end posts and cross bracing overhead.">
     <figcaption>Figure 1</figcaption>
   </figure>
   <figure class="figure" style="flex-grow: 1.78">
