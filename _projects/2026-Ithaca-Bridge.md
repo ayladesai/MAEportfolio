@@ -131,7 +131,7 @@ $$
 
 $$
 \begin{aligned}
-\sigma_{allow} &= \frac{F}{A} \
+\sigma_{allow} &= \frac{F}{A} \\
 A &= \frac{F}{\sigma_{allow}}
 \end{aligned}
 $$
