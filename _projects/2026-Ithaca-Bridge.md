@@ -234,3 +234,43 @@ Multiplying each minimum area by $$k$$ gives the new minimum cross-sectional are
 Beam HI still carries no force, so it keeps its 1 mm side length.
 
 In this case, we should round up to ensure that each beam has at least the side length necessary to maintain a factor of safety of 2. In addition, we want to round because it makes sourcing the proper beams for constructing this bridge much easier.
+
+Given the changes to each beam's dimensions and weight, we can now do a final stress check. With the rounded side lengths, the total weight of one truss is 196.56 N, so the self-weight factor becomes:
+
+$$
+k = \frac{15 \text{ kN} + 0.19656 \text{ kN}}{15 \text{ kN}} = 1.01310
+$$
+
+We can then compute the new force in each beam from its deck-load force:
+
+$$
+F = F_{deck} \, k
+$$
+
+Using this force, we can compute the new stress in each beam and the resulting factor of safety:
+
+$$
+\begin{aligned}
+\sigma &= \frac{F}{A} \\
+FS &= \frac{250 \text{ MPa}}{\sigma}
+\end{aligned}
+$$
+
+| Members | Deck-load force (kN) | Force (kN) | Area (mm²) | Stress (MPa) | Factor of safety |
+|---|---:|---:|---:|---:|---:|
+| $$F_{BE} = F_{MO}$$ | 8.438 | 8.548 | 72.25 | 118.312 | 2.113 |
+| $$F_{EG} = F_{KM}$$ | 10.547 | 10.685 | 90.25 | 118.394 | 2.112 |
+| $$F_{GI} = F_{IK}$$ | 11.250 | 11.397 | 100.00 | 113.974 | 2.193 |
+| $$F_{AC} = F_{NP}$$ | 4.922 | 4.986 | 42.25 | 118.020 | 2.118 |
+| $$F_{CD} = F_{LN}$$ | 4.922 | 4.986 | 42.25 | 118.020 | 2.118 |
+| $$F_{DF} = F_{JL}$$ | 8.438 | 8.548 | 72.25 | 118.312 | 2.113 |
+| $$F_{FH} = F_{HJ}$$ | 10.547 | 10.685 | 90.25 | 118.394 | 2.112 |
+| $$F_{AB} = F_{OP}$$ | 8.203 | 8.311 | 72.25 | 115.025 | 2.173 |
+| $$F_{BD} = F_{LO}$$ | 5.859 | 5.936 | 49.00 | 121.146 | 2.064 |
+| $$F_{EF} = F_{JM}$$ | 3.516 | 3.562 | 30.25 | 117.741 | 2.123 |
+| $$F_{GH} = F_{HK}$$ | 1.172 | 1.187 | 12.25 | 96.916 | 2.580 |
+| $$F_{BC} = F_{NO}$$ | 1.875 | 1.900 | 16.00 | 118.723 | 2.106 |
+| $$F_{DE} = F_{LM}$$ | 2.813 | 2.849 | 25.00 | 113.974 | 2.193 |
+| $$F_{FG} = F_{JK}$$ | 0.938 | 0.950 | 9.00 | 105.531 | 2.369 |
+| $$F_{HI}$$ | 0.000 | 0.000 | 1.00 | 0.000 | – |
+{: .state-table .member-table}
