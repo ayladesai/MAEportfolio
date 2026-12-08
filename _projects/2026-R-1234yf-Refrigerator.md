@@ -334,4 +334,21 @@ so the compressor needs about 14.5% more displacement. Compressor power increase
 
 #### Necessary changes to the system's hardware
 
-The compressor must be designed to accommodate the 14.5% higher volumetric flow rate, and will also need to draw 10.5% more power. Thus, the compressor may need resizing to accommodate this larger flow rate, with about 14.5% more displacement. The expansion valve has a significant 33.6% increase in mass flow rate across it, which would involve increasing the size of its orifice. The pressure ratio across the expansion valve changes very little (−4.03%), so the larger orifice is needed because of the increased mass flow rate rather than a change in pressure. In addition, most valves are specified to operate on a specific saturation curve, meaning that the expansion valve must be suited to function with R-1234yf.
+The compressor must be designed to accommodate the 14.5% higher volumetric flow rate, and will also need to draw 10.5% more power. Thus, the compressor may need resizing to accommodate this larger flow rate, with about 14.5% more displacement. The expansion valve has a significant 33.6% increase in mass flow rate across it, which would involve increasing the size of its orifice. The pressure difference across the expansion valve, from the condenser to the evaporator, changes very little:
+
+$$
+\begin{aligned}
+\Delta P_{1234yf} &= 13.02 \text{ bar} - 3.73 \text{ bar} = \boxed{9.29 \text{ bar}} \\
+\Delta P_{134a} &= 13.189 \text{ bar} - 3.626 \text{ bar} = 9.563 \text{ bar} \approx \boxed{9.56 \text{ bar}}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\%\,\text{difference} &= \frac{\Delta P_{1234yf} - \Delta P_{134a}}{\Delta P_{134a}} \times 100\% \\
+&= \frac{9.29 \text{ bar} - 9.563 \text{ bar}}{9.563 \text{ bar}} \times 100\% \\
+&= -2.85475\% \approx \boxed{-2.85\%}
+\end{aligned}
+$$
+
+So the larger orifice is needed because of the increased mass flow rate rather than a change in pressure. In addition, most valves are specified to operate on a specific saturation curve, meaning that the expansion valve must be suited to function with R-1234yf.
