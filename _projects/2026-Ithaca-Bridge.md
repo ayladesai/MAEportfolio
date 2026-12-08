@@ -128,3 +128,10 @@ Having found all the internal forces, we can now compute the minimum cross-secti
 $$
 \sigma_{allow} = \frac{\sigma_y}{FS} = \frac{250 \text{ MPa}}{2} = 125 \text{ MPa}
 $$
+
+$$
+\begin{aligned}
+\sigma_{allow} &= \frac{F}{A} \
+A &= \frac{F}{\sigma_{allow}}
+\end{aligned}
+$$
