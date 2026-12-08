@@ -67,3 +67,11 @@ First, we need to solve for the support reactions $$A_x$$, $$A_y$$ and $$P_y$$ u
 </figure>
 
 Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use the method of joints to solve for the internal force in each member. Since the truss is symmetric, members in mirrored positions carry equal internal forces, so we can solve the left half and carry the solutions over to the right half.
+
+<figure class="figure">
+  <img src="{{ '/assets/images/joint-a.png' | relative_url }}" style="background: #fff; max-width: 800px; margin: 0 auto" alt="Handwritten method of joints at joint A. Free-body diagram with Ay upward, F_end downward, F_AC to the right and F_AB at angle theta above it. Sum of forces in y: Ay + F_AB sin theta − F_end = 0, so F_AB = (−Ay + F_end) / sin theta = (−7.5 kN + 0.9375 kN) / (2 m / 2.5 m) = −8.203125 kN. Sum of forces in x: F_AB cos theta + F_AC = 0, so F_AC = −F_AB cos theta = −(−8.203125)(1.5 / 2.5) = 4.921875 kN.">
+</figure>
+
+<figure class="figure">
+  <img src="{{ '/assets/images/joint-c.png' | relative_url }}" style="background: #fff; max-width: 707px; margin: 0 auto" alt="Handwritten method of joints at joint C. Free-body diagram with F_BC upward, the joint load F downward, F_AC to the left and F_CD to the right. F_BC = F = 1.875 kN, and F_AC = F_CD = 4.921875 kN.">
+</figure>
