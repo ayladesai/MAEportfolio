@@ -124,3 +124,7 @@ Members in mirrored positions on the right half carry the same force as their co
 {: .state-table .member-table}
 
 Having found all the internal forces, we can now compute the minimum cross-sectional area for each member, given that the yield strength of structural steel is 250 MPa.
+
+$$
+\sigma_{allow} = \frac{\sigma_y}{FS} = \frac{250 \text{ MPa}}{2} = 125 \text{ MPa}
+$$
