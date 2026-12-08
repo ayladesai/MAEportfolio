@@ -62,4 +62,8 @@ $$
 
 First, we need to solve for the support reactions $$A_x$$, $$A_y$$ and $$P_y$$ using $$\Sigma F = 0$$ and $$\Sigma M = 0$$.
 
+<figure class="figure">
+  <img src="{{ '/assets/images/support-reactions.png' | relative_url }}" style="background: #fff; max-width: 630px; margin: 0 auto" alt="Handwritten support reaction calculations. Sum of forces in i gives Ax = 0 kN. Sum of forces in j gives Ay + Py = 7F + 2F_end. Sum of moments about H gives Ay(4a) = Py(4a), so Ay = Py. Then 2Ay = 7F + 2F_end, so Ay = 15 kN / 2 = 7.5 kN and Py = Ay = 7.5 kN.">
+</figure>
+
 Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use the method of joints to solve for the internal force in each member. Since the truss is symmetric, members in mirrored positions carry equal internal forces, so we can solve the left half and carry the solutions over to the right half.
