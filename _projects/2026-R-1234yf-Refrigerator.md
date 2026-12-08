@@ -189,18 +189,9 @@ h_2 &= h_1 + \frac{h_{2s} - h_1}{\eta_c} \\
 \end{aligned}
 $$
 
-Since $$h_2$$ is greater than $$h_g = 391.98 \text{ kJ/kg}$$ at 50 °C, state 2 is a superheated vapor, so $$T_2$$ comes from the superheated-vapor table. The condenser pressure of 13.02 bar falls just above the 13 bar section, so first interpolate in temperature at 12 bar and at 13 bar, then in pressure.
+Since $$h_2$$ is greater than $$h_g = 391.98 \text{ kJ/kg}$$ at 50 °C, state 2 is a superheated vapor, so $$T_2$$ comes from the superheated-vapor table. The condenser pressure of 13.02 bar falls between the 13 bar and 14 bar sections, so first interpolate in temperature at 13 bar and at 14 bar, then in pressure.
 
-At 12 bar, $$h = 395.9433 \text{ kJ/kg}$$ falls between the 50 °C and 55 °C rows:
-
-$$
-\begin{aligned}
-T_{12} &= 50^\circ\text{C} + \frac{395.9433 \text{ kJ/kg} - 394.60 \text{ kJ/kg}}{400.60 \text{ kJ/kg} - 394.60 \text{ kJ/kg}}\,(55^\circ\text{C} - 50^\circ\text{C}) \\
-&= 51.1194^\circ\text{C}
-\end{aligned}
-$$
-
-At 13 bar, it falls between the same two rows:
+At 13 bar, $$h = 395.9433 \text{ kJ/kg}$$ falls between the 50 °C and 55 °C rows:
 
 $$
 \begin{aligned}
@@ -209,13 +200,22 @@ T_{13} &= 50^\circ\text{C} + \frac{395.9433 \text{ kJ/kg} - 392.00 \text{ kJ/kg}
 \end{aligned}
 $$
 
+At 14 bar, it falls between the 55 °C and 60 °C rows:
+
+$$
+\begin{aligned}
+T_{14} &= 55^\circ\text{C} + \frac{395.9433 \text{ kJ/kg} - 395.80 \text{ kJ/kg}}{402.20 \text{ kJ/kg} - 395.80 \text{ kJ/kg}}\,(60^\circ\text{C} - 55^\circ\text{C}) \\
+&= 55.1120^\circ\text{C}
+\end{aligned}
+$$
+
 Interpolating in pressure to 13.02 bar:
 
 $$
 \begin{aligned}
-T_2 &= T_{13} + \frac{13.02 \text{ bar} - 13 \text{ bar}}{13 \text{ bar} - 12 \text{ bar}}\,(T_{13} - T_{12}) \\
-&= 53.1296^\circ\text{C} + (0.02)(53.1296^\circ\text{C} - 51.1194^\circ\text{C}) \\
-&= 53.1698^\circ\text{C} \approx \boxed{53.2^\circ\text{C}}
+T_2 &= T_{13} + \frac{13.02 \text{ bar} - 13 \text{ bar}}{14 \text{ bar} - 13 \text{ bar}}\,(T_{14} - T_{13}) \\
+&= 53.1296^\circ\text{C} + (0.02)(55.1120^\circ\text{C} - 53.1296^\circ\text{C}) \\
+&= 53.1693^\circ\text{C} \approx \boxed{53.2^\circ\text{C}}
 \end{aligned}
 $$
 
