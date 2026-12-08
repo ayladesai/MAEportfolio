@@ -232,3 +232,5 @@ Multiplying each minimum area by $$k$$ gives the new minimum cross-sectional are
 {: .state-table .member-table}
 
 Beam HI still carries no force, so it keeps its 1 mm side length.
+
+In this case, we should round up to ensure that each beam has at least the side length necessary to maintain a factor of safety of 2. In addition, we want to round because it makes sourcing the proper beams for constructing this bridge much easier.
