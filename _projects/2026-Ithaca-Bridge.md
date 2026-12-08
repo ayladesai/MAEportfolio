@@ -170,3 +170,11 @@ m = \rho A L
 $$
 
 where $$\rho = 7860 \text{ kg/m}^3$$ is the density of structural steel.
+
+The weight of each beam is then:
+
+$$
+W = mg
+$$
+
+where $$g = 9.81 \text{ m/s}^2$$.
