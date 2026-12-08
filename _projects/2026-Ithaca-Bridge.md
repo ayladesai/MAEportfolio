@@ -95,3 +95,7 @@ Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use th
 <figure class="figure">
   <img src="{{ '/assets/images/joint-g.png' | relative_url }}" style="background: #fff; max-width: 911px; margin: 0 auto" alt="Handwritten method of joints at joint G. Free-body diagram with F_EG to the left, F_GI to the right, F_FG downward and F_GH angled down to the right. Sum of forces in y: −F_FG − F_GH sin theta = 0, so F_GH = −F_FG / sin theta = 0.9375 / (2/2.5) = 1.171875 kN. Sum of forces in x: F_GI + F_GH cos theta − F_EG = 0, so F_GI = F_EG − F_GH cos theta = −10.546875 − (1.171875)(1.5/2.5) = −11.25 kN.">
 </figure>
+
+<figure class="figure">
+  <img src="{{ '/assets/images/joint-i.png' | relative_url }}" style="background: #fff; max-width: 601px; margin: 0 auto" alt="Handwritten method of joints at joint I. Free-body diagram with F_GI to the left, F_IK to the right and F_HI downward. F_HI = 0 kN.">
+</figure>
