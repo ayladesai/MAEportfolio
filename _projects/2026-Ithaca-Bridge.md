@@ -122,3 +122,5 @@ Members in mirrored positions on the right half carry the same force as their co
 | $$F_{FG} = F_{JK}$$ | 0.938 | Compression |
 | $$F_{HI}$$ | 0.000 | Zero-force |
 {: .state-table .member-table}
+
+Having found all the internal forces, we can now compute the minimum cross-sectional area for each member, given that the yield strength of structural steel is 250 MPa.
