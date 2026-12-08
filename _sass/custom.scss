@@ -321,6 +321,14 @@ main {
   background: $surface;
 }
 
+// A drawing would lose its ends if cropped, so a project with
+// `image_fit: contain` shows the whole picture on white instead.
+.project-card img.fit-contain {
+  object-fit: contain;
+  background: #fff;
+  padding: $s-1;
+}
+
 .project-card .card-title {
   font-size: 1rem;
   letter-spacing: -.01em;

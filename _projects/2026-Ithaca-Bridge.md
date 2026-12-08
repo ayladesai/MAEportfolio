@@ -5,6 +5,10 @@ description: Advanced Statics Project
 technologies:
   - Onshape
 featured: true   # change to true to always show this project on your home page
+image: /assets/images/final-truss-design.png
+imagealt: Dimensioned drawing of the final 12 m by 2 m steel truss, with every member labeled by its square bar side length
+image_fit: contain   # show the whole drawing on its card instead of cropping it
+hero: false          # the drawing already appears in the Executive Summary
 ---
 
 ## Givens
