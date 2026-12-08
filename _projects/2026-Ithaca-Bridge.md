@@ -283,3 +283,5 @@ To analyze deflection in a truss, we can use the unit load method. This involves
   <img src="{{ '/assets/images/truss-unit-load-diagram.png' | relative_url }}" style="background: #fff" alt="Free-body diagram of one side truss for the unit load method, 12 m long and 2 m tall, with the same joints and member lengths as Figure 3 (a = 1.5 m, b = 2.5 m, c = 2 m). A single 1 kN load acts downward at bottom joint H at midspan, with a pin support at A giving reactions Ax and Ay and a roller at P giving Py.">
   <figcaption>Figure 4</figcaption>
 </figure>
+
+Now we can solve for the support reactions $$A_x$$, $$A_y$$ and $$P_y$$ under the unit load.
