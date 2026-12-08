@@ -137,3 +137,22 @@ A &= \frac{F}{\sigma_{allow}}
 $$
 
 We can then plug in all of the internal force values found above.
+
+| Members | Force (kN) | Minimum area (mm²) |
+|---|---:|---:|
+| $$A_{BE} = A_{MO}$$ | 8.438 | 67.500 |
+| $$A_{EG} = A_{KM}$$ | 10.547 | 84.375 |
+| $$A_{GI} = A_{IK}$$ | 11.250 | 90.000 |
+| $$A_{AC} = A_{NP}$$ | 4.922 | 39.375 |
+| $$A_{CD} = A_{LN}$$ | 4.922 | 39.375 |
+| $$A_{DF} = A_{JL}$$ | 8.438 | 67.500 |
+| $$A_{FH} = A_{HJ}$$ | 10.547 | 84.375 |
+| $$A_{AB} = A_{OP}$$ | 8.203 | 65.625 |
+| $$A_{BD} = A_{LO}$$ | 5.859 | 46.875 |
+| $$A_{EF} = A_{JM}$$ | 3.516 | 28.125 |
+| $$A_{GH} = A_{HK}$$ | 1.172 | 9.375 |
+| $$A_{BC} = A_{NO}$$ | 1.875 | 15.000 |
+| $$A_{DE} = A_{LM}$$ | 2.813 | 22.500 |
+| $$A_{FG} = A_{JK}$$ | 0.938 | 7.500 |
+| $$A_{HI}$$ | 0.000 | 0.000 |
+{: .state-table .member-table}
