@@ -56,7 +56,7 @@ w &= \frac{F_{total}}{L} = \frac{15 \text{ kN}}{12 \text{ m}} = 1.25 \text{ kN/m
 $$ 
 
 <figure class="figure">
-  <img src="{{ '/assets/images/truss-free-body-diagram.png' | relative_url }}" style="background: #fff" alt="Free-body diagram of one side truss, 12 m long and 2 m tall. Bottom joints A, C, D, F, H, J, L, N and P and top joints B, E, G, I, K, M and O are spaced a = 1.5 m apart, with diagonals b = 2.5 m and verticals c = 2 m. A pin support at A gives reactions Ax and Ay, a roller at P gives Py, and a distributed load w = 1.25 kN/m acts downward along the bottom chord.">
+  <img src="{{ '/assets/images/truss-free-body-diagram.png' | relative_url }}" style="background: #fff" alt="Free-body diagram of one side truss, 12 m long and 2 m tall. Bottom joints A, C, D, F, H, J, L, N and P and top joints B, E, G, I, K, M and O are spaced a = 1.5 m apart, with diagonals b = 2.5 m and verticals c = 2 m. A pin support at A gives reactions Ax and Ay, a roller at P gives Py. The deck load acts as point loads at the bottom joints: F = wa = (1.25 kN/m)(1.5 m) = 1.875 kN downward at each interior joint C through N, and F_end = w(a/2) = (1.25 kN/m)(0.75 m) = 0.9375 kN downward at A and P.">
   <figcaption>Figure 3</figcaption>
 </figure>
 
