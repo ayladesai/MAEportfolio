@@ -364,3 +364,5 @@ $$
 Since 19.79 mm is less than the 25 mm deflection limit, this truss passes the maximum deflection requirement.
 
 ## Conclusion
+
+The final design is a 12 m Pratt-style truss that is 2 m tall and built from solid square steel bars. The bars range in side length from 1 mm to 10 mm. The mass is 20.04 kg per truss and 40.07 kg for the entire bridge. The minimum factor of safety is 2.064, and the maximum deflection is 19.79 mm. Below is a drawing of the final design.
