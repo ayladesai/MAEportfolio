@@ -73,5 +73,5 @@ Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use th
 </figure>
 
 <figure class="figure">
-  <img src="{{ '/assets/images/joint-c.png' | relative_url }}" style="background: #fff; max-width: 707px; margin: 0 auto" alt="Handwritten method of joints at joint C. Free-body diagram with F_BC upward, the joint load F downward, F_AC to the left and F_CD to the right. F_BC = F = 1.875 kN, and F_AC = F_CD = 4.921875 kN.">
+  <img src="{{ '/assets/images/joint-c.png' | relative_url }}" style="background: #fff; max-width: 634px; margin: 0 auto" alt="Handwritten method of joints at joint C. Free-body diagram with F_BC upward, the joint load F downward, F_AC to the left and F_CD to the right. F_BC = F = 1.875 kN, and F_AC = F_CD = 4.921875 kN.">
 </figure>
