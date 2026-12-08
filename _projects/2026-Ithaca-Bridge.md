@@ -324,3 +324,11 @@ The internal force in every member under the 1 kN unit load is summarized below.
 | $$F_{FG} = F_{JK}$$ | 0.500 | Compression | -0.500 |
 | $$F_{HI}$$ | 0.000 | Zero-force | 0.000 |
 {: .state-table .member-table}
+
+Given all of the information computed above, we can now compute the deflection of joint H due to the deck load. We can do this using the following equation:
+
+$$
+\delta_H = \sum_i \frac{f_i F_i L_i}{A_i E} \, n_i
+$$
+
+where $$f_i$$ is the force in member $$i$$ per unit load, $$F_i$$ is its force under the deck load, $$L_i$$ is its length, $$A_i$$ is its cross-sectional area, $$E$$ is the modulus of elasticity of steel and $$n_i$$ is the number of members with those values.
