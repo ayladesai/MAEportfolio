@@ -162,3 +162,9 @@ $$
 | $$A_{FG} = A_{JK}$$ | 0.938 | 7.500 | 2.739 |
 | $$A_{HI}$$ | 0.000 | 0.000 | 0.000 |
 {: .state-table .member-table}
+
+Now we have to factor in the weight of each beam. Using the cross-sectional areas above as a first guess, we can compute the mass of each beam:
+
+$$
+m = \rho A L
+$$
