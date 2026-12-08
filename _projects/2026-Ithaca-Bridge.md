@@ -332,3 +332,25 @@ $$
 $$
 
 where $$f_i$$ is the force in member $$i$$ per unit load, $$F_i$$ is its force under the deck load, $$L_i$$ is its length, $$A_i$$ is its cross-sectional area, $$E$$ is the modulus of elasticity of steel and $$n_i$$ is the number of members with those values.
+
+Using $$E = 200$$ GPa for structural steel, the forces with self-weight from the final stress check, and the rounded cross-sectional areas, each member contributes:
+
+| Member | Force (N) | Length (m) | $$f$$ | Area (m²) | Count | $$\frac{f_i F_i L_i}{A_i E} n_i$$ (mm) |
+|---|---:|---:|---:|---:|---:|---:|
+| BE, MO | -8,548.0 | 1.5 | -0.750 | 72.25 × 10⁻⁶ | 2 | 1.3310 |
+| EG, KM | -10,685.0 | 1.5 | -1.125 | 90.25 × 10⁻⁶ | 2 | 1.9979 |
+| GI, IK | -11,397.4 | 1.5 | -1.500 | 100.00 × 10⁻⁶ | 2 | 2.5644 |
+| AC, NP | 4,986.4 | 1.5 | 0.375 | 42.25 × 10⁻⁶ | 2 | 0.6639 |
+| CD, LN | 4,986.4 | 1.5 | 0.375 | 42.25 × 10⁻⁶ | 2 | 0.6639 |
+| DF, JL | 8,548.0 | 1.5 | 0.750 | 72.25 × 10⁻⁶ | 2 | 1.3310 |
+| FH, HJ | 10,685.0 | 1.5 | 1.125 | 90.25 × 10⁻⁶ | 2 | 1.9979 |
+| AB, OP | -8,310.6 | 2.5 | -0.625 | 72.25 × 10⁻⁶ | 2 | 1.7973 |
+| BD, LO | 5,936.1 | 2.5 | 0.625 | 49.00 × 10⁻⁶ | 2 | 1.8929 |
+| EF, JM | 3,561.7 | 2.5 | 0.625 | 30.25 × 10⁻⁶ | 2 | 1.8397 |
+| GH, HK | 1,187.2 | 2.5 | 0.625 | 12.25 × 10⁻⁶ | 2 | 1.5143 |
+| BC, NO | 1,899.6 | 2.0 | 0.000 | 16.00 × 10⁻⁶ | 2 | 0.0000 |
+| DE, LM | -2,849.3 | 2.0 | -0.500 | 25.00 × 10⁻⁶ | 2 | 1.1397 |
+| FG, JK | -949.8 | 2.0 | -0.500 | 9.00 × 10⁻⁶ | 2 | 1.0553 |
+| HI | 0.0 | 2.0 | 0.000 | 1.00 × 10⁻⁶ | 1 | 0.0000 |
+| **Total** | | | | | | **19.79** |
+{: .state-table .member-table}
