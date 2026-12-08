@@ -178,3 +178,5 @@ W = mg
 $$
 
 where $$g = 9.81 \text{ m/s}^2$$.
+
+Since beam HI cannot actually have a side length of zero, we will give it a side length of 1 mm.
