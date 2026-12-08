@@ -38,6 +38,7 @@ kramdown:
 # Plugins (previously gems:)
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from   # lets a page list old addresses that forward to it
 
 # Files that live in this repository but are never published to the web.
 # Setting this replaces Jekyll's own default list, so the Gemfile and vendor

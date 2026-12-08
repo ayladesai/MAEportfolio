@@ -3,6 +3,8 @@ layout: project
 title: R-1234yf Refrigerator
 description: Redesigning a refrigeration cycle to use R-1234yf refrigerant.
 featured: false   # change to true to always show this project on your home page
+redirect_from:
+  - /projects/2026-New-Project/
 image: /assets/images/refrigeration-cycle.svg
 imagealt: Diagram of the vapor-compression cycle. Refrigerant flows from the evaporator at 5 °C (state 1) to the compressor with efficiency 0.75 (state 2), the condenser at 50 °C (state 3), and the expansion valve where h4 equals h3 (state 4), then back to the evaporator.
 ---
