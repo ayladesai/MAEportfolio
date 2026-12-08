@@ -27,3 +27,7 @@ featured: true   # change to true to always show this project on your home page
 - The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load.
 - The load must be transferred symmetrically to the two longitudinal trusses.
 - The self-weight of the truss members must be included in the final design verification.
+
+## Find
+
+A suitable truss design that satisfies all of these conditions and minimizes weight.
