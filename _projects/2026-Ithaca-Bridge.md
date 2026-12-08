@@ -75,3 +75,7 @@ Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use th
 <figure class="figure">
   <img src="{{ '/assets/images/joint-c.png' | relative_url }}" style="background: #fff; max-width: 634px; margin: 0 auto" alt="Handwritten method of joints at joint C. Free-body diagram with F_BC upward, the joint load F downward, F_AC to the left and F_CD to the right. F_BC = F = 1.875 kN, and F_AC = F_CD = 4.921875 kN.">
 </figure>
+
+<figure class="figure">
+  <img src="{{ '/assets/images/joint-b.png' | relative_url }}" style="background: #fff; max-width: 917px; margin: 0 auto" alt="Handwritten method of joints at joint B. Free-body diagram with F_BE to the right, F_BC downward, and F_AB and F_BD angled down to the left and right at theta from vertical. Sum of forces in y: −F_AB sin theta − F_BC − F_BD sin theta = 0, so F_BD = (−F_AB sin theta − F_BC) / sin theta = ((8.203125)(2/2.5) − 1.875) / (2/2.5) = 5.859375 kN. Sum of forces in x: F_BE + F_BD cos theta − F_AB cos theta = 0, so F_BE = F_AB cos theta − F_BD cos theta = (−8.203125)(1.5/2.5) − (5.859375)(1.5/2.5) = −8.4375 kN.">
+</figure>
