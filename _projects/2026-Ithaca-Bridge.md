@@ -53,6 +53,6 @@ $$
 F_{total} &= wL \\
 w &= \frac{F_{total}}{L} \\
 &= \frac{15 \text{ kN}}{12 \text{ m}} \\
-&= \boxed{1.25 \text{ kN/m}}
+&= 1.25 \text{ kN/m}
 \end{aligned}
 $$ 
