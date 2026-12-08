@@ -81,5 +81,5 @@ Given that $$A_x = 0$$, $$A_y = 7.5$$ kN and $$P_y = 7.5$$ kN, we can now use th
 </figure>
 
 <figure class="figure">
-  <img src="{{ '/assets/images/joint-d.png' | relative_url }}" style="background: #fff; max-width: 839px; margin: 0 auto" alt="Handwritten method of joints at joint D. Free-body diagram with F_BD angled up to the left, F_DE upward, F_CD to the left, F_DF to the right and the joint load F downward. Sum of forces in y: F_DE − F + F_BD sin theta = 0, so F_DE = F_BD sin theta − F = (5.859375)(2/2.5) − 1.875 = 2.8125 kN. Sum of forces in x: F_DF − F_CD − F_BD cos theta = 0, so F_DF = F_CD + F_BD cos theta = 4.921875 + (5.859375)(1.5/2.5) = 8.4375 kN.">
+  <img src="{{ '/assets/images/joint-d.png' | relative_url }}" style="background: #fff; max-width: 851px; margin: 0 auto" alt="Handwritten method of joints at joint D. Free-body diagram with F_BD angled up to the left, F_DE upward, F_CD to the left, F_DF to the right and the joint load F downward. Sum of forces in y: F_DE − F + F_BD sin theta = 0, so F_DE = −F_BD sin theta + F = −(5.859375)(2/2.5) + 1.875 = −2.8125 kN. Sum of forces in x: F_DF − F_CD − F_BD cos theta = 0, so F_DF = F_CD + F_BD cos theta = 4.921875 + (5.859375)(1.5/2.5) = 8.4375 kN.">
 </figure>
