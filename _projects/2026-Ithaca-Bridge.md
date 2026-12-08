@@ -33,7 +33,7 @@ featured: true   # change to true to always show this project on your home page
 A suitable truss design that satisfies all of these conditions and minimizes weight.
 
 ## Design and Analysis
-To start designing this truss, I wanted to take inspiration from trusses that have already been engineered. We can see in figures 1 and 2 that most trusses are made of two-force members linked to form triangles then connected on the top or bottom by straight members for simplicity. They are also usually symmetric, and feature the same pattern on both sides.
+To start designing this truss, I wanted to take inspiration from trusses that have already been engineered. We can see in Figures 1 and 2 that most trusses are made of two-force members linked to form triangles, then connected on the top or bottom by straight members for simplicity. They are also usually symmetric and feature the same pattern on both sides. In addition, trusses are typically made out of a form of structural steel and are constructed out of an I-beam cross section to minimize weight while maximizing stiffness and bending resistance. As a result of these common industry practices, my bridge will follow a similar design using structural steel I-beams and will be made up of many triangles.
 
 <div class="figure-row">
   <figure class="figure" style="flex-grow: 1.5">
@@ -45,3 +45,5 @@ To start designing this truss, I wanted to take inspiration from trusses that ha
     <figcaption>Figure 2</figcaption>
   </figure>
 </div>
+
+Since the bridge is constructed by connecting two identical halves, I will assume that each half will endure half of the structural load, 15 kN. 
