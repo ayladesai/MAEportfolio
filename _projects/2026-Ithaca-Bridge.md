@@ -168,3 +168,5 @@ Now we have to factor in the weight of each beam. Using the cross-sectional area
 $$
 m = \rho A L
 $$
+
+where $$\rho = 7860 \text{ kg/m}^3$$ is the density of structural steel.
