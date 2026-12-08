@@ -61,3 +61,7 @@ $$
 </figure>
 
 First, we need to solve for the support reactions $$A_x$$, $$A_y$$ and $$P_y$$ using $$\Sigma F = 0$$ and $$\Sigma M = 0$$.
+
+<figure class="figure">
+  <img src="{{ '/assets/images/support-reactions.png' | relative_url }}" style="background: #fff; max-width: 640px; margin: 0 auto" alt="Handwritten support reaction calculations. Sum of forces in i gives Ax = 0 kN, and sum of forces in j gives Ay + Py = wL. Sum of moments about P gives (wL)(6 m) − Ay(12 m) = 0, so Ay = ½wL = ½(1.25)(12) = 7.5 kN. Then Py = wL − Ay = (1.25)(12) − 7.5 = 7.5 kN.">
+</figure>
