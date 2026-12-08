@@ -273,7 +273,7 @@ $$
 | Compressor power (kW) | 1.79 | 1.98 | +10.5% |
 | Cooling COP | 3.63 | 3.29 | −9.49% |
 | Condenser heat rejection (kW) | 8.29 | 8.48 | +2.27% |
-| Compressor inlet volume flow (m³/h) | 10.19 | 11.7 | +14.5% |
+| Compressor inlet volume flow (m³/h) | 10.19 | 11.67 | +14.5% |
 {: .state-table}
 
 Each change is measured from R-134a, using the unrounded R-1234yf values:
