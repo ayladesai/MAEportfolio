@@ -303,3 +303,24 @@ Now we can solve each joint.
 <figure class="figure">
   <img src="{{ '/assets/images/unit-load-joints-g-i.png' | relative_url }}" style="background: #fff; max-width: 675px; margin: 0 auto" alt="Handwritten unit load method of joints for joints G and I. Joint G: −F_FG − F_GH sin theta = 0 gives F_GH = −F_FG / sin theta = 0.5 / (2/2.5) = 0.625 kN, and F_GI = F_EG − F_GH cos theta = (−1.125) − (0.625)(1.5/2.5) = −1.5 kN. Joint I: F_HI = 0 kN.">
 </figure>
+
+The internal force in every member under the 1 kN unit load is summarized below. Dividing each force by the 1 kN unit load gives a unitless force per unit load, $$f$$, which is negative for members in compression.
+
+| Members | Force (kN) | Sense | Per unit load, $$f$$ |
+|---|---:|---|---:|
+| $$F_{BE} = F_{MO}$$ | 0.750 | Compression | -0.750 |
+| $$F_{EG} = F_{KM}$$ | 1.125 | Compression | -1.125 |
+| $$F_{GI} = F_{IK}$$ | 1.500 | Compression | -1.500 |
+| $$F_{AC} = F_{NP}$$ | 0.375 | Tension | 0.375 |
+| $$F_{CD} = F_{LN}$$ | 0.375 | Tension | 0.375 |
+| $$F_{DF} = F_{JL}$$ | 0.750 | Tension | 0.750 |
+| $$F_{FH} = F_{HJ}$$ | 1.125 | Tension | 1.125 |
+| $$F_{AB} = F_{OP}$$ | 0.625 | Compression | -0.625 |
+| $$F_{BD} = F_{LO}$$ | 0.625 | Tension | 0.625 |
+| $$F_{EF} = F_{JM}$$ | 0.625 | Tension | 0.625 |
+| $$F_{GH} = F_{HK}$$ | 0.625 | Tension | 0.625 |
+| $$F_{BC} = F_{NO}$$ | 0.000 | Zero-force | 0.000 |
+| $$F_{DE} = F_{LM}$$ | 0.500 | Compression | -0.500 |
+| $$F_{FG} = F_{JK}$$ | 0.500 | Compression | -0.500 |
+| $$F_{HI}$$ | 0.000 | Zero-force | 0.000 |
+{: .state-table .member-table}
