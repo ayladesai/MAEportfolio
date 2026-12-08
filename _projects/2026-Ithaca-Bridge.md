@@ -299,3 +299,7 @@ Now we can solve each joint.
 <figure class="figure">
   <img src="{{ '/assets/images/unit-load-joints-d-e-f.png' | relative_url }}" style="background: #fff; max-width: 468px; margin: 0 auto" alt="Handwritten unit load method of joints for joints D, E and F. Joint D: F_DE = −F_BD sin theta = −(0.625)(2/2.5) = −0.5 kN, and F_DF = F_CD + F_BD cos theta = 0.375 + (0.625)(1.5/2.5) = 0.75 kN. Joint E: F_EF = −F_DE / sin theta = 0.5 / (2/2.5) = 0.625 kN, and F_EG = F_BE − F_EF cos theta = −0.75 − (0.625)(1.5/2.5) = −1.125 kN. Joint F: F_FG = −F_EF sin theta = −(0.625)(2/2.5) = −0.5 kN, and F_FH = F_DF + F_EF cos theta = 0.75 + (0.625)(1.5/2.5) = 1.125 kN.">
 </figure>
+
+<figure class="figure">
+  <img src="{{ '/assets/images/unit-load-joints-g-i.png' | relative_url }}" style="background: #fff; max-width: 675px; margin: 0 auto" alt="Handwritten unit load method of joints for joints G and I. Joint G: −F_FG − F_GH sin theta = 0 gives F_GH = −F_FG / sin theta = 0.5 / (2/2.5) = 0.625 kN, and F_GI = F_EG − F_GH cos theta = (−1.125) − (0.625)(1.5/2.5) = −1.5 kN. Joint I: F_HI = 0 kN.">
+</figure>
