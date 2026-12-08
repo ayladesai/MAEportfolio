@@ -32,6 +32,14 @@ featured: true   # change to true to always show this project on your home page
 
 A suitable truss design that satisfies all of these conditions and minimizes weight.
 
+## Executive Summary
+
+The final design is a 12 m Pratt-style truss that is 2 m tall and built from solid square steel bars. The bars range in side length from 1 mm to 10 mm. The mass is 20.04 kg per truss and 40.07 kg for the entire bridge. The minimum factor of safety is 2.064, and the maximum deflection is 19.79 mm. Below is a drawing of the final design.
+
+<figure class="figure">
+  <img src="{{ '/assets/images/final-truss-design.png' | relative_url }}" style="background: #fff" alt="Dimensioned drawing of the final truss design, the same drawing as Figure 5. It is 12 m long and 2.0 m tall, with every member labeled by its square bar side length in millimeters, from 1 mm at the midspan vertical to 10 mm at the center of the top chord.">
+</figure>
+
 ## Design and Analysis
 To start designing this truss, I wanted to take inspiration from trusses that have already been engineered. We can see in Figures 1 and 2 that most trusses are made of two-force members linked to form triangles, then connected on the top or bottom by straight members for simplicity. They are also usually symmetric and feature the same pattern on both sides. In addition, trusses are typically made out of a form of structural steel and are constructed out of an I-beam cross section to minimize weight while maximizing stiffness. As a result of these common industry practices, my bridge will follow a similar design using structural steel. However, in this case all loads on the bridge members are axial, so bending is not a central failure mode. Instead, we mainly want to consider yielding, and thus the shape of the beam does not matter; only the cross-sectional area does. For this design, I will be using square beams for simplicity.
 
